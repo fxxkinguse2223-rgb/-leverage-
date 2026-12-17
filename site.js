@@ -59,23 +59,23 @@ document.addEventListener('DOMContentLoaded', () => {
     ov.className = 'intro';
     ov.setAttribute('aria-hidden', 'true');
     ov.innerHTML =
-      '<svg viewBox="-4 -6 46 44"><polygon points="22,21 15,35 29,35" fill="#F26B1D"/>' +
-      '<g class="beam"><line x1="3" y1="30" x2="37" y2="14" stroke="#1C1917" stroke-width="3.4" stroke-linecap="round"/>' +
-      '<rect x="29" y="4" width="8" height="8" fill="#F26B1D"/></g>' +
-      '<circle class="push" cx="2" cy="16" r="2.2" fill="#1C1917"/></svg>' +
-      '<p class="catch">小さな力で、<span>大きく動かす。</span></p>' +
+      '<svg viewBox="-30 -40 100 80"><polygon points="22,21 15,35 29,35" fill="#F26B1D"/>' +
+      '<g class="beam"><line x1="3" y1="30" x2="37" y2="14" stroke="#1C1917" stroke-width="3.4" stroke-linecap="round"/></g>' +
+      '<rect class="drop" x="0.5" y="5.5" width="5" height="5" fill="#1C1917"/>' +
+      '<rect class="box" x="29" y="4" width="8" height="8" fill="#F26B1D"/></svg>' +
+      '<p class="catch"><span>小さな力で、</span><span>大きく動かす。</span></p>' +
       '<p class="skip">タップで閉じる</p>';
     document.body.appendChild(ov);
     document.body.style.overflow = 'hidden';
     let done = false;
     const end = () => {
       if (done) return; done = true;
-      ov.classList.add('out'); document.body.style.overflow = '';
-      setTimeout(() => ov.remove(), 600);
+      ov.classList.add('lift'); document.body.style.overflow = '';
+      setTimeout(() => ov.remove(), 700);
     };
     ov.addEventListener('click', end);
     document.addEventListener('keydown', end, { once: true });
-    setTimeout(end, 2300);
+    setTimeout(end, 2100);
   }
 
   // スクロールでふわっと出る
