@@ -46,6 +46,58 @@ document.addEventListener('DOMContentLoaded', () => {
   });
   document.querySelectorAll('.gnav a').forEach(a => a.addEventListener('click', closeMenu));
 
+  // ---- 動き（「動きを減らす」設定の人には出さない） ----
+  const calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // 始まり画面：トップページを開いた最初の1回だけ（押すと飛ばせる）
+  const isTop = !!document.getElementById('about');
+  let seen = false;
+  try { seen = sessionStorage.getItem('lv_intro') === '1'; } catch (e) {}
+  if (isTop && !calm && !seen && !location.hash) {
+    try { sessionStorage.setItem('lv_intro', '1'); } catch (e) {}
+    const ov = document.createElement('div');
+    ov.className = 'intro';
+    ov.setAttribute('aria-hidden', 'true');
+    ov.innerHTML =
+      '<svg viewBox="-4 -6 46 44"><polygon points="22,21 15,35 29,35" fill="#F26B1D"/>' +
+      '<g class="beam"><line x1="3" y1="30" x2="37" y2="14" stroke="#1C1917" stroke-width="3.4" stroke-linecap="round"/>' +
+      '<rect x="29" y="4" width="8" height="8" fill="#F26B1D"/></g>' +
+      '<circle class="push" cx="2" cy="16" r="2.2" fill="#1C1917"/></svg>' +
+      '<p class="catch">小さな力で、<span>大きく動かす。</span></p>' +
+      '<p class="skip">タップで閉じる</p>';
+    document.body.appendChild(ov);
+    document.body.style.overflow = 'hidden';
+    let done = false;
+    const end = () => {
+      if (done) return; done = true;
+      ov.classList.add('out'); document.body.style.overflow = '';
+      setTimeout(() => ov.remove(), 600);
+    };
+    ov.addEventListener('click', end);
+    document.addEventListener('keydown', end, { once: true });
+    setTimeout(end, 2300);
+  }
+
+  // スクロールでふわっと出る
+  if (!calm && 'IntersectionObserver' in window) {
+    const items = [];
+    document.querySelectorAll('section .wrap').forEach(w => {
+      let i = 0;
+      Array.from(w.children).forEach(el => {
+        if (el.tagName === 'STYLE') return;
+        // カードが並ぶ所は1枚ずつ
+        const grid = el.matches('.svc2,.svc-grid,.ai-grid,.team,.price-grid,.promise,.steps,.aiflow,.two');
+        const targets = grid ? Array.from(el.children) : [el];
+        targets.forEach(t => { t.classList.add('rv'); t.style.setProperty('--d', Math.min(i++, 5) * 0.06 + 's'); items.push(t); });
+      });
+    });
+    document.documentElement.classList.add('anim');
+    const io = new IntersectionObserver(es => {
+      es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+    items.forEach(t => io.observe(t));
+  }
+
   // コピーライトの年（毎年自動で変わる）
   document.querySelectorAll('[data-year]').forEach(el => {
     el.textContent = new Date().getFullYear();
