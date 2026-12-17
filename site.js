@@ -11,7 +11,7 @@ const CONTACT_MAILS = 'r.kuboyama@leverage-jp.com,k.nakamura@leverage-jp.com';
 document.addEventListener('DOMContentLoaded', () => {
   // 「メールで無料相談する」ボタンの行き先
   const mail = 'mailto:' + CONTACT_MAILS +
-    '?subject=' + encodeURIComponent('【HPより】無料相談のお申し込み') +
+    '?subject=' + encodeURIComponent('【HPより】30分の無料相談のお申し込み') +
     '&body=' + encodeURIComponent('会社名：\nお名前：\nご相談内容（採用／AI業務効率化／その他）：\n');
   document.querySelectorAll('[data-form]').forEach(a => {
     a.href = mail;
