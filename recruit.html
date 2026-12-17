@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>採用支援（RPO）｜株式会社レバレッジ</title>
+<title>採用支援｜株式会社レバレッジ</title>
 <meta name="description" content="株式会社レバレッジの採用支援(RPO)サービス紹介ページ。採用実務をまるごと代行し、社長は最終判断だけ。求人原稿作成、スカウト運用、求人媒体の販売・選定・掲載、エージェントコントロール、一次面接代行。料金は月額15万円〜の固定・成果報酬なし。北九州の中小企業向け。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -26,34 +26,33 @@
   a{color:inherit}
   @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
+<link rel="stylesheet" href="common.css">
 </head>
 <body>
 
-<!-- ===== ヘッダー ===== -->
-<style>
-  .hdr{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-  .hdr .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
-  .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px;letter-spacing:.04em;text-decoration:none}
-  .brand .en{font-family:var(--en);font-size:11px;font-weight:600;letter-spacing:.22em;color:var(--sub)}
-  .nav{display:flex;gap:22px;font-size:13.5px;font-weight:500}
-  .nav a{color:var(--ink2);text-decoration:none}
-  .nav a:hover{color:var(--orange)}
-  .hdr-cta{background:var(--ink);color:var(--bg);padding:9px 16px;border-radius:999px;font-size:13px;font-weight:700;text-decoration:none}
-  @media(max-width:720px){.nav{display:none}}
-</style>
-<header class="hdr"><div class="wrap">
+<!-- ===== ヘッダー（全ページ共通） ===== -->
+<header class="hdr" id="hdr"><div class="wrap">
   <a class="brand" href="index.html">
     <svg width="26" height="24" viewBox="1 2 38 35" aria-hidden="true"><line x1="3" y1="30" x2="37" y2="14" stroke="var(--ink)" stroke-width="4" stroke-linecap="round"/><polygon points="22,21 15,35 29,35" fill="var(--orange)"/><rect x="29" y="4" width="8" height="8" fill="var(--orange)"/></svg>
     <span>株式会社レバレッジ<br><span class="en">LEVERAGE</span></span>
   </a>
-  <nav class="nav">
-    <a href="#worry">こんな悩み</a>
-    <a href="#service">サービス</a>
-    <a href="#flow">進め方</a>
-    <a href="#price">料金</a>
+  <button class="menu-btn" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="gnav"><span></span></button>
+  <nav class="gnav" id="gnav" aria-label="メインメニュー">
+    <div class="dd now">
+      <button class="dd-btn" type="button" aria-expanded="false">業務内容<i class="car"></i></button>
+      <div class="dd-menu">
+        <a href="recruit.html"><span class="no">SERVICE 01</span><b>採用支援</b><small>採用代行（RPO）・求人原稿・スカウト・求人媒体の販売</small></a>
+        <a href="ai.html"><span class="no">SERVICE 02</span><b>AI業務効率化</b><small>メール・手順書・日報・提案書・議事録をAIで早く</small></a>
+      </div>
+    </div>
+    <a href="index.html#about">私たちについて</a>
+    <a href="index.html#team">メンバー</a>
+    <a href="index.html#faq">よくある質問</a>
+    <a href="index.html#company">会社概要</a>
+    <a href="#contact" class="hdr-cta">無料相談（30分）</a>
   </nav>
-  <a href="#contact" class="hdr-cta">無料で相談</a>
 </div></header>
+
 
 <!-- ===== ヒーロー ===== -->
 <style>
@@ -72,8 +71,8 @@
   .btn-ghost{border:1.5px solid var(--line);color:var(--ink)}
 </style>
 <section class="hero"><div class="wrap">
-  <div class="crumb"><a href="index.html">ホーム</a> ／ 採用支援（RPO）</div>
-  <div class="eyebrow">RECRUITMENT / RPO</div>
+  <div class="crumb"><a href="index.html">ホーム</a> ／ 業務内容 ／ 採用支援</div>
+  <div class="eyebrow">SERVICE 01 ｜ 採用支援</div>
   <h1>採用の実務は、<br><span class="hl">まるごと手放す。</span></h1>
   <p class="lead">求人づくりから応募対応、面接まで。採用にかかる“手を動かす仕事”をレバレッジが引き受けます。社長がやるのは、最後に「会う・決める」だけ。北九州から、近くで付き添います。</p>
   <div class="btns">

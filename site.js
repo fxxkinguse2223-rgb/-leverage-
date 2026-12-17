@@ -17,6 +17,35 @@ document.addEventListener('DOMContentLoaded', () => {
     a.href = mail;
   });
 
+  // メニュー（スマホは開閉式、「業務内容」は押すと開く）
+  const hdr = document.getElementById('hdr');
+  const mbtn = hdr && hdr.querySelector('.menu-btn');
+  const closeMenu = () => {
+    if (!hdr) return;
+    hdr.classList.remove('open'); document.body.classList.remove('menu-open');
+    if (mbtn) mbtn.setAttribute('aria-expanded', 'false');
+  };
+  if (mbtn) mbtn.addEventListener('click', () => {
+    const open = hdr.classList.toggle('open');
+    document.body.classList.toggle('menu-open', open);
+    mbtn.setAttribute('aria-expanded', String(open));
+  });
+  document.querySelectorAll('.dd').forEach(dd => {
+    const b = dd.querySelector('.dd-btn');
+    b.addEventListener('click', e => {
+      e.stopPropagation();
+      const open = dd.classList.toggle('open');
+      b.setAttribute('aria-expanded', String(open));
+    });
+  });
+  document.addEventListener('click', e => {
+    document.querySelectorAll('.dd.open').forEach(dd => { if (!dd.contains(e.target)) dd.classList.remove('open'); });
+  });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') { document.querySelectorAll('.dd.open').forEach(dd => dd.classList.remove('open')); closeMenu(); }
+  });
+  document.querySelectorAll('.gnav a').forEach(a => a.addEventListener('click', closeMenu));
+
   // コピーライトの年（毎年自動で変わる）
   document.querySelectorAll('[data-year]').forEach(el => {
     el.textContent = new Date().getFullYear();
@@ -30,7 +59,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const t = document.querySelector(id);
       if (!t) return;
       e.preventDefault();
-      const y = t.getBoundingClientRect().top + window.scrollY - 56;
+      const y = t.getBoundingClientRect().top + window.scrollY - 70;
       window.scrollTo({ top: y, behavior: 'smooth' });
       history.replaceState(null, '', id);
     });

@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI業務効率化｜株式会社レバレッジ</title>
+<meta name="description" content="株式会社レバレッジのAI業務効率化。メール・手順書とマニュアル・日報・提案書・議事録を、御社のやり方に合わせてAIで早く終わる仕組みにします。5つから2つ選んで30万円（税別）。北九州から近くで伴走します。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#1C1917; --ink2:#44403C; --sub:#57534E;
+    --orange:#F26B1D; --orange-soft:#FDF0E7;
+    --bg:#FFFFFF; --bg2:#FAF8F6; --line:#E7E3DF;
+    --disp:"Noto Sans JP",system-ui,sans-serif;
+    --body:"Noto Sans JP",system-ui,sans-serif;
+    --en:"Space Grotesk",sans-serif;
+    color-scheme:light;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:var(--body);color:var(--ink);background:var(--bg);line-height:1.8;-webkit-font-smoothing:antialiased;word-break:auto-phrase;overflow-wrap:break-word}
+  h1,h2,h3,h4{text-wrap:balance}
+  p{text-wrap:pretty}
+  .wrap{max-width:960px;margin:0 auto;padding:0 20px}
+  a{color:inherit}
+  @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+
+<!-- ===== ヘッダー（全ページ共通） ===== -->
+<header class="hdr" id="hdr"><div class="wrap">
+  <a class="brand" href="index.html">
+    <svg width="26" height="24" viewBox="1 2 38 35" aria-hidden="true"><line x1="3" y1="30" x2="37" y2="14" stroke="var(--ink)" stroke-width="4" stroke-linecap="round"/><polygon points="22,21 15,35 29,35" fill="var(--orange)"/><rect x="29" y="4" width="8" height="8" fill="var(--orange)"/></svg>
+    <span>株式会社レバレッジ<br><span class="en">LEVERAGE</span></span>
+  </a>
+  <button class="menu-btn" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="gnav"><span></span></button>
+  <nav class="gnav" id="gnav" aria-label="メインメニュー">
+    <div class="dd now">
+      <button class="dd-btn" type="button" aria-expanded="false">業務内容<i class="car"></i></button>
+      <div class="dd-menu">
+        <a href="recruit.html"><span class="no">SERVICE 01</span><b>採用支援</b><small>採用代行（RPO）・求人原稿・スカウト・求人媒体の販売</small></a>
+        <a href="ai.html"><span class="no">SERVICE 02</span><b>AI業務効率化</b><small>メール・手順書・日報・提案書・議事録をAIで早く</small></a>
+      </div>
+    </div>
+    <a href="index.html#about">私たちについて</a>
+    <a href="index.html#team">メンバー</a>
+    <a href="index.html#faq">よくある質問</a>
+    <a href="index.html#company">会社概要</a>
+    <a href="#contact" class="hdr-cta">無料相談（30分）</a>
+  </nav>
+</div></header>
+
+
+<!-- ===== ヒーロー ===== -->
+<style>
+  .hero{background:var(--bg2);border-bottom:1px solid var(--line);padding:44px 0 56px}
+  .crumb{font-size:12px;color:var(--sub);margin-bottom:22px}
+  .crumb a{color:var(--sub);text-decoration:none}
+  .crumb a:hover{color:var(--orange)}
+  .hero .eyebrow{font-family:var(--en);font-size:12px;font-weight:700;letter-spacing:.2em;color:var(--orange);display:flex;align-items:center;gap:10px;margin-bottom:16px}
+  .hero .eyebrow::before{content:"";width:22px;height:2px;background:var(--orange)}
+  .hero h1{font-family:var(--disp);font-size:clamp(28px,4.6vw,42px);font-weight:900;line-height:1.35;letter-spacing:.02em;text-wrap:balance}
+  .hero h1 .hl{color:var(--orange)}
+  .hero .lead{margin-top:18px;font-size:15.5px;color:var(--ink2);line-height:1.95;max-width:40em}
+  .hero .btns{margin-top:26px;display:flex;gap:12px;flex-wrap:wrap}
+  .btn{display:inline-block;padding:13px 26px;border-radius:999px;font-weight:700;font-size:14.5px;text-decoration:none}
+  .btn-primary{background:var(--orange);color:#fff}
+  .btn-ghost{border:1.5px solid var(--line);color:var(--ink)}
+</style><section class="hero"><div class="wrap">
+  <div class="crumb"><a href="index.html">ホーム</a> ／ 業務内容 ／ AI業務効率化</div>
+  <div class="eyebrow">SERVICE 02 ｜ AI業務効率化</div>
+    <h1>毎日の書類仕事を、<br><span class="hl">AIで早く終わらせる。</span></h1>
+    <p class="lead">メール・手順書・日報・提案書・議事録。御社のやり方に合わせて「AIで早く終わる仕組み」を作り、社内に定着するまで北九州から近くで伴走します。</p>
+    <div class="btns">
+      <a href="#contact" class="btn btn-primary" data-form>30分の無料相談（メール）</a>
+      <a href="#price" class="btn btn-ghost">料金を見る</a>
+    </div>
+</div></section>
+
+<style>
+  .band{background:var(--bg);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .svc-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:26px}
+  .svc-card{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:20px 22px;box-shadow:0 1px 3px rgba(28,25,23,.04)}
+  .svc-card h3{font-size:15px;font-weight:700;margin-bottom:6px;display:flex;align-items:center;gap:8px}
+  .svc-card h3::before{content:"";width:7px;height:7px;border-radius:2px;background:var(--orange);flex-shrink:0}
+  .svc-card p{font-size:13.5px;color:var(--sub);line-height:1.8}
+  .svc-lead{font-size:15px;color:var(--ink2);max-width:40em;line-height:1.95}
+  @media(max-width:720px){.svc-grid{grid-template-columns:1fr}}
+</style><style>
+  .sec{padding:60px 0;scroll-margin-top:72px}
+  .eyebrow{font-family:var(--en);font-size:12px;font-weight:700;letter-spacing:.2em;color:var(--orange);display:flex;align-items:center;gap:10px;margin-bottom:14px}
+  .eyebrow::before{content:"";width:22px;height:2px;background:var(--orange)}
+  .sec h2{font-family:var(--disp);font-size:clamp(22px,3.4vw,30px);font-weight:900;letter-spacing:.03em;line-height:1.4;margin-bottom:18px;text-wrap:balance}
+  #price-ai{display:block;scroll-margin-top:72px}
+</style>
+<!-- ===== AI業務効率化 ===== -->
+<style>
+  .ai-sec{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .ai-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px}
+  .ai-grid .svc-card.more{border-style:dashed;background:transparent;box-shadow:none}
+  .ai-worry{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+  .ai-worry span{background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:13px;color:var(--ink2)}
+  .ai-effect{margin-top:22px;display:flex;align-items:center;gap:16px;background:var(--bg);border:1px solid var(--line);border-left:3px solid var(--orange);border-radius:10px;padding:16px 20px}
+  .ai-effect b{font-size:26px;font-weight:900;color:var(--orange);white-space:nowrap;font-family:var(--disp)}
+  .ai-effect p{font-size:13.5px;color:var(--ink2);line-height:1.8}
+  .ai-sub{font-size:18px;font-weight:900;margin:44px 0 14px;padding-left:12px;border-left:4px solid var(--orange)}
+  .ba{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:22px 24px}
+  .ba-head{font-size:16px;font-weight:700;display:flex;align-items:center;gap:10px;margin-bottom:16px}
+  .ba-tag{background:var(--ink);color:#fff;font-size:11.5px;font-weight:700;border-radius:5px;padding:2px 9px}
+  .ba-body{display:grid;grid-template-columns:1fr 40px 1fr;gap:10px;align-items:stretch}
+  .ba-col{border-radius:12px;padding:16px 18px;display:flex;flex-direction:column;gap:8px}
+  .ba-col.before{background:var(--bg2);border:1px solid var(--line)}
+  .ba-col.after{background:var(--orange-soft);border:1.5px solid var(--orange)}
+  .ba-lbl{font-family:var(--en);font-size:11.5px;font-weight:700;letter-spacing:.12em;color:var(--sub)}
+  .after .ba-lbl{color:var(--orange)}
+  .ba-col p{font-size:13.5px;color:var(--ink2);line-height:1.8;flex:1}
+  .ba-num{font-size:14px;font-weight:700}
+  .ba-num b{font-size:32px;font-weight:900;font-family:var(--disp);margin:0 2px}
+  .after .ba-num b{color:var(--orange)}
+  .ba-arrow{display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:900;color:var(--orange)}
+  .ba-note{font-size:12px;color:var(--sub);margin-top:14px;line-height:1.7}
+  .aiflow{list-style:none;display:grid;grid-template-columns:repeat(6,1fr);gap:10px;counter-reset:none}
+  .aiflow li{position:relative;background:var(--bg);border:1px solid var(--line);border-top:3px solid var(--orange);border-radius:10px;padding:14px 12px 14px;display:flex;flex-direction:column;gap:3px}
+  .aiflow li:not(:last-child)::after{content:"";position:absolute;right:-9px;top:24px;width:8px;height:8px;border-top:2px solid var(--orange);border-right:2px solid var(--orange);transform:rotate(45deg);z-index:1}
+  .af-n{font-family:var(--en);font-weight:700;font-size:13px;color:var(--orange)}
+  .aiflow b{font-size:14.5px}
+  .aiflow small{font-size:11.5px;color:var(--orange);font-weight:700}
+  .aiflow p{font-size:12px;color:var(--sub);line-height:1.7;margin-top:3px}
+  @media(max-width:860px){.ai-grid{grid-template-columns:1fr 1fr}.aiflow{grid-template-columns:1fr 1fr 1fr}.aiflow li::after{display:none}}
+  @media(max-width:560px){.ba-body{grid-template-columns:1fr}.ba-arrow{transform:rotate(90deg);height:28px}.aiflow{grid-template-columns:1fr}.aiflow li{display:grid;grid-template-columns:28px 1fr;column-gap:8px}.aiflow li>*{grid-column:2}.aiflow .af-n{grid-column:1;grid-row:1/span 3}}
+  @media(max-width:560px){.ai-grid{grid-template-columns:1fr}.ai-effect{flex-direction:column;align-items:flex-start;gap:4px}}
+</style>
+<section class="sec ai-sec" id="ai"><div class="wrap">
+  <div class="eyebrow">WHAT WE DO</div>
+  <h2>お手伝いできること</h2>
+  <p class="svc-lead">毎日の書類やメールに追われて、本業の時間が足りない。AIを使いたいが、何から始めればいいか分からない。そんな会社に、<strong>御社のやり方に合わせた「AIで早く終わる仕組み」</strong>を作ってお渡しします。導入して終わりではなく、社内に定着するまで近くで伴走します。</p>
+  <div class="ai-worry">
+    <span>書類やメールに追われている</span><span>何から始めればいいか分からない</span><span>社内に詳しい人がいない</span><span>入れても使われない</span>
+  </div>
+  <div class="ai-grid">
+    <div class="svc-card"><h3>メール</h3><p>お客さまへの返信や案内文の下書きを、会社の言い方でAIが作ります。</p></div>
+    <div class="svc-card"><h3>手順書・マニュアル</h3><p>手順書を整え、社員が「これどうするの？」と聞けば答える窓口を作ります。</p></div>
+    <div class="svc-card"><h3>日報</h3><p>毎日の日報を入れるだけで、週報・月報はAIがまとめます。紙の日報の写真から表を作ることもできます。</p></div>
+    <div class="svc-card"><h3>提案書</h3><p>商談のメモから、提案書の骨組みと下書きを作ります。</p></div>
+    <div class="svc-card"><h3>議事録</h3><p>会議の録音から議事録を作り、「誰が・いつまでに・何を」の表まで仕上げます。</p></div>
+    <div class="svc-card more"><h3>業務自動化ツールの開発・その他</h3><p>5つ以外のお仕事の仕組みづくりや、手作業を自動にする道具づくりもご相談ください。料金は別にお見積りします。</p></div>
+  </div>
+  <div class="ai-effect"><b>月6時間ほど</b><p>社員1人あたり、これくらいの時間が減る見込みです。<br>（聞き取りのあと、御社の場合の見込みをお伝えします。）</p></div>
+
+  <h3 class="ai-sub">たとえば、こう変わります</h3>
+  <div class="ba">
+    <div class="ba-head"><span class="ba-tag">例</span>運送会社の日報まとめ</div>
+    <div class="ba-body">
+      <div class="ba-col before">
+        <div class="ba-lbl">BEFORE　今まで</div>
+        <p>ドライバーの紙の日報を、事務の方が1枚ずつ見ながらパソコンの表に打ち込む。</p>
+        <div class="ba-num">月 <b>約20</b> 時間</div>
+      </div>
+      <div class="ba-arrow" aria-hidden="true">→</div>
+      <div class="ba-col after">
+        <div class="ba-lbl">AFTER　これから</div>
+        <p>日報をスマホで撮って送るだけ。AIが読み取って表にするので、事務の方は確かめて直すだけ。</p>
+        <div class="ba-num">月 <b>約5</b> 時間</div>
+      </div>
+    </div>
+    <p class="ba-note">※ 実績ではなく、考え方を伝えるための例です。減る時間は会社ごとに違います（推測です。）。無料相談のあと、御社の場合の見込みをお伝えします。</p>
+  </div>
+
+  <h3 class="ai-sub">相談から導入までの流れ</h3>
+  <ol class="aiflow">
+    <li><span class="af-n">1</span><b>無料相談</b><small>30分・メールで受付</small><p>お困りごとを伺い、AIで減らせそうかをお伝えします。</p></li>
+    <li><span class="af-n">2</span><b>聞き取り</b><small>今のやり方を確認</small><p>どの仕事に、月何時間かかっているかを一緒に測ります。</p></li>
+    <li><span class="af-n">3</span><b>ご提案</b><small>お見積り</small><p>どの仕事で月何時間減るかと、費用をお伝えします。</p></li>
+    <li><span class="af-n">4</span><b>仕組みづくり</b><small>御社の書式に合わせて</small><p>AIの仕組みと手順書を作り、社員の方へ説明します。</p></li>
+    <li><span class="af-n">5</span><b>試し運転</b><small>2週間</small><p>実際に使い、減った時間を確かめながら直します。</p></li>
+    <li><span class="af-n">6</span><b>本番</b><small>ご希望でサポート</small><p>毎日の仕事で使います。月額サポートで定着まで伴走。</p></li>
+  </ol>
+</div></section>
+
+<style>
+  .steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin-top:24px;counter-reset:st}
+  .step{position:relative;padding:0 14px}
+  .step:not(:last-child){border-right:1px solid var(--line)}
+  .step .n{font-family:var(--en);font-size:13px;font-weight:700;color:var(--orange)}
+  .step h4{font-size:14px;font-weight:700;margin:4px 0 5px}
+  .step p{font-size:12px;color:var(--sub);line-height:1.7}
+  .promise{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:30px}
+  .promise div{border:1px solid var(--line);border-left:3px solid var(--orange);border-radius:10px;padding:16px 20px}
+  .promise h4{font-size:14.5px;font-weight:700;color:var(--orange);margin-bottom:5px}
+  .promise p{font-size:13px;color:var(--ink2);line-height:1.8}
+  @media(max-width:720px){.steps{grid-template-columns:1fr;gap:14px}.step{border-right:none!important;border-left:2px solid var(--line)}.promise{grid-template-columns:1fr}}
+</style><style>
+  .price-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:26px}
+  .price-card{border:1px solid var(--line);border-radius:16px;padding:22px 26px;background:var(--bg)}
+  .price-card .cap{font-size:13px;font-weight:700;color:var(--orange);letter-spacing:.06em;margin-bottom:10px}
+  .price-card .badge{display:inline-block;background:var(--orange-soft);color:var(--orange);font-size:11.5px;font-weight:700;padding:4px 10px;border-radius:999px;margin-bottom:10px;letter-spacing:.03em}
+  .price-card .amt{font-family:var(--disp);font-weight:900;letter-spacing:.01em;margin:6px 0 0;line-height:1.1;display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 6px}
+  .price-card .amt .mo{font-size:15px;font-weight:700;color:var(--ink2)}
+  .price-card .amt .yen{font-size:34px;white-space:nowrap}
+  .price-card .amt small{font-size:12.5px;font-weight:700;color:var(--sub)}
+  .price-card .desc{font-size:13.5px;color:var(--ink2);line-height:1.8;margin-top:10px}
+  .price-card ul{margin-top:12px;padding-left:0;list-style:none}
+  .price-card li{font-size:13px;color:var(--sub);line-height:1.9;padding-left:18px;position:relative}
+  .price-card li::before{content:"";position:absolute;left:0;top:11px;width:7px;height:7px;border-radius:2px;background:var(--orange)}
+  .price-note{font-size:12px;color:var(--sub);margin-top:16px;line-height:1.7}
+  .sub-fee{margin-top:14px;padding-top:14px;border-top:1px dashed var(--line);font-size:13px;color:var(--ink2);line-height:1.8}
+  .sub-fee b{color:var(--ink)}
+  .price-grid.three{grid-template-columns:1fr}
+  .price-h{font-size:17px;font-weight:900;margin:34px 0 10px;padding-left:12px;border-left:4px solid var(--orange);scroll-margin-top:72px}
+  #price .price-h:first-of-type{margin-top:4px}
+  @media(max-width:720px){.price-grid{grid-template-columns:1fr}}
+</style>
+<section class="sec" id="price"><div class="wrap">
+  <div class="eyebrow">PRICING</div>
+  <h2>料金</h2>
+  <span id="price-ai"></span>
+  <div class="price-grid">
+    <div class="price-card">
+      <div class="cap">仕組みづくり</div>
+      <div class="amt"><span class="mo">5つから2つ選んで</span><span class="yen">30万円</span><small>（税別）</small></div>
+      <div class="desc">メール・手順書とマニュアル・日報・提案書・議事録の5つから、2つを選んで御社用に作ります。</div>
+      <ul><li>聞き取りと、今かかっている時間の確認</li><li>御社の書式に合わせたAIの仕組みづくり</li><li>使い方の手順書と、社員の方への説明</li><li>試しに使って、減った時間を一緒に確認</li></ul>
+    </div>
+    <div class="price-card">
+      <div class="cap">月額サポート（ご希望の方）</div>
+      <div class="amt"><span class="mo">月額</span><span class="yen">2万円</span><small>（税別）</small></div>
+      <div class="desc">作ったあとも安心。「使われなくなる」を防ぎます。</div>
+      <ul><li>月1回の訪問</li><li>質問し放題</li><li>ひな形の手直し</li><li>新しい社員の方への説明</li></ul>
+    </div>
+  </div>
+  <p class="price-note">※ 5つ以外のお仕事の仕組みづくりは、別にお見積りします。</p>
+
+  <div class="promise" style="margin-top:28px">
+    <div><h4>減らなければ、直します</h4><p>手順どおり使って時間が減らなければ、1か月無料で直します。</p></div>
+    <div><h4>決めた金額を超えません</h4><p>お見積りで決めた金額を超えて請求することはありません。</p></div>
+  </div>
+</div></section>
+
+<!-- ===== お問い合わせ ===== -->
+<style>
+  .contact{background:var(--orange-soft);border-top:1px solid var(--line)}
+  .contact .eyebrow{color:var(--orange)}
+  .contact h2{color:var(--ink);font-family:var(--disp);font-size:clamp(22px,3.4vw,30px);font-weight:900;letter-spacing:.03em;margin-bottom:12px}
+  .contact p.lead{font-size:15px;color:var(--ink2);line-height:1.9;max-width:38em}
+  .persons{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:28px}
+  .person{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:20px 22px;box-shadow:0 1px 3px rgba(28,25,23,.04)}
+  .person .role{font-size:12px;color:var(--orange);font-weight:700;letter-spacing:.08em}
+  .person .nm{font-size:18px;font-weight:700;margin:3px 0 10px;letter-spacing:.06em;color:var(--ink)}
+  .person .row{font-size:13.5px;color:var(--ink2);line-height:1.95}
+  .person .row .k{font-family:var(--en);font-size:11px;font-weight:600;color:var(--sub);letter-spacing:.1em;margin-right:8px}
+  .contact-grid{display:grid;grid-template-columns:1.4fr .9fr;gap:24px;margin-top:30px;align-items:start}
+  .cform{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:26px 26px;display:flex;flex-direction:column;gap:16px;box-shadow:0 1px 3px rgba(28,25,23,.04)}
+  .cform .frow{display:flex;flex-direction:column;gap:7px}
+  .cform .frow.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .cform .frow.two > div{display:flex;flex-direction:column;gap:7px}
+  .cform label{font-size:12.5px;font-weight:700;color:var(--ink2);display:flex;align-items:center;gap:8px}
+  .cform .req{background:var(--orange);color:#fff;font-size:10px;font-weight:700;padding:2px 7px;border-radius:5px;letter-spacing:.04em}
+  .cform input,.cform textarea{background:var(--bg2);border:1px solid var(--line);border-radius:9px;padding:11px 13px;font-size:14px;color:var(--ink);font-family:var(--body);width:100%}
+  .cform input::placeholder,.cform textarea::placeholder{color:var(--sub)}
+  .cform input:focus,.cform textarea:focus{outline:none;border-color:var(--orange)}
+  .cform textarea{resize:vertical}
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{font-size:12.5px;color:var(--ink2);border:1px solid var(--line);border-radius:999px;padding:6px 14px;cursor:pointer;user-select:none;background:var(--bg)}
+  .chip:hover{border-color:var(--orange);color:var(--orange)}
+  .submit{background:var(--orange);color:#fff;border:none;border-radius:999px;padding:14px;font-size:15px;font-weight:700;font-family:var(--body);cursor:pointer;margin-top:4px}
+  .submit:hover{filter:brightness(1.05)}
+  .form-note{font-size:11.5px;color:var(--sub);text-align:center;margin-top:-4px}
+  .persons-col{display:flex;flex-direction:column;gap:14px}
+  .persons-col .or{font-size:13px;color:var(--sub);line-height:1.7}
+  .dev-note{font-size:12px;color:var(--orange);background:rgba(242,107,29,.1);border:1px solid rgba(242,107,29,.3);border-radius:10px;padding:12px 16px;margin-top:22px;line-height:1.7}
+  .dev-note b{color:var(--ink)}
+  @media(max-width:720px){.persons{grid-template-columns:1fr}.contact-grid{grid-template-columns:1fr}.cform .frow.two{grid-template-columns:1fr}}
+</style>
+<section class="sec contact" id="contact"><div class="wrap">
+  <div class="eyebrow">CONTACT</div>
+  <h2>まずは30分、無料でお話を聞かせてください。</h2>
+  <p class="lead">「AIを何から始めればいいか分からない」という段階でも大丈夫です。メールでお気軽にご連絡ください。</p>
+
+  <div class="contact-grid">
+    <!-- メールで相談 -->
+    <div class="cform" style="justify-content:center;text-align:center;gap:14px">
+      <p style="font-size:16px;font-weight:700">無料相談のお申し込み</p>
+      <p style="font-size:13.5px;color:var(--ink2);line-height:1.9">下のボタンを押すとメールの作成画面が開きます。会社名・お名前・ご相談内容をご記入のうえ、送ってください。</p>
+      <a class="submit" data-form href="#contact" style="text-decoration:none;display:block">30分の無料相談を申し込む（メール）</a>
+      <p class="form-note">※ 2営業日以内に担当よりご連絡します。</p>
+    </div>
+
+    <!-- 直接連絡 -->
+    <div class="persons-col">
+      <p class="or">担当へ直接メールでも受け付けています</p>
+      <div class="person">
+        <div class="role">AI技術担当</div>
+        <div class="nm">中村 洸貴</div>
+        <div class="row"><span class="k">MAIL</span><a href="mailto:k.nakamura@leverage-jp.com" style="color:inherit;text-decoration:none">k.nakamura@leverage-jp.com</a></div>
+      </div>
+    </div>
+  </div>
+
+</div></section>
+
+<!-- ===== フッター ===== -->
+<style>
+  .ft{padding:28px 0;border-top:1px solid var(--line);background:var(--bg)}
+  .ft .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  .ft .b{display:flex;align-items:center;gap:9px;font-weight:700;font-size:15px;text-decoration:none;color:var(--ink)}
+  .ft .cp{font-family:var(--en);font-size:11px;color:var(--sub);letter-spacing:.08em}
+  .ft .back{font-size:13px;color:var(--sub);text-decoration:none}
+  .ft .back:hover{color:var(--orange)}
+</style>
+<footer class="ft"><div class="wrap">
+  <a class="b" href="index.html">
+    <svg width="22" height="20" viewBox="1 2 38 35" aria-hidden="true"><line x1="3" y1="30" x2="37" y2="14" stroke="var(--ink)" stroke-width="4" stroke-linecap="round"/><polygon points="22,21 15,35 29,35" fill="var(--orange)"/><rect x="29" y="4" width="8" height="8" fill="var(--orange)"/></svg>
+    株式会社レバレッジ
+  </a>
+  <a class="back" href="index.html">← トップページへ戻る</a>
+  <div class="cp">© <span data-year>2027</span> LEVERAGE Inc.</div>
+</div></footer>
+
+<script src="site.js"></script>
+</body>
+</html>

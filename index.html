@@ -31,36 +31,33 @@
   a{color:inherit}
   @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
+<link rel="stylesheet" href="common.css">
 </head>
 <body>
 
-<!-- ===== ヘッダー ===== -->
-<style>
-  .hdr{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-  .hdr .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
-  .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px;letter-spacing:.04em}
-  .brand .en{font-family:var(--en);font-size:11px;font-weight:600;letter-spacing:.22em;color:var(--sub)}
-  .nav{display:flex;gap:18px;font-size:13.5px;font-weight:500}
-  .nav a{color:var(--ink2);text-decoration:none}
-  .nav a:hover{color:var(--orange)}
-  .hdr-cta{background:var(--ink);color:var(--bg);padding:9px 16px;border-radius:999px;font-size:13px;font-weight:700;text-decoration:none}
-  @media(max-width:860px){.nav{display:none}}
-</style>
-<header class="hdr"><div class="wrap">
-  <div class="brand">
+<!-- ===== ヘッダー（全ページ共通） ===== -->
+<header class="hdr" id="hdr"><div class="wrap">
+  <a class="brand" href="index.html">
     <svg width="26" height="24" viewBox="1 2 38 35" aria-hidden="true"><line x1="3" y1="30" x2="37" y2="14" stroke="var(--ink)" stroke-width="4" stroke-linecap="round"/><polygon points="22,21 15,35 29,35" fill="var(--orange)"/><rect x="29" y="4" width="8" height="8" fill="var(--orange)"/></svg>
     <span>株式会社レバレッジ<br><span class="en">LEVERAGE</span></span>
-  </div>
-  <nav class="nav">
+  </a>
+  <button class="menu-btn" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="gnav"><span></span></button>
+  <nav class="gnav" id="gnav" aria-label="メインメニュー">
+    <div class="dd">
+      <button class="dd-btn" type="button" aria-expanded="false">業務内容<i class="car"></i></button>
+      <div class="dd-menu">
+        <a href="recruit.html"><span class="no">SERVICE 01</span><b>採用支援</b><small>採用代行（RPO）・求人原稿・スカウト・求人媒体の販売</small></a>
+        <a href="ai.html"><span class="no">SERVICE 02</span><b>AI業務効率化</b><small>メール・手順書・日報・提案書・議事録をAIで早く</small></a>
+      </div>
+    </div>
     <a href="#about">私たちについて</a>
-    <a href="#recruit">採用支援</a>
-    <a href="#ai">AI業務効率化</a>
-    <a href="#price">料金</a>
+    <a href="#team">メンバー</a>
     <a href="#faq">よくある質問</a>
     <a href="#company">会社概要</a>
+    <a href="#contact" class="hdr-cta">無料相談（30分）</a>
   </nav>
-  <a href="#contact" class="hdr-cta">お問い合わせ</a>
 </div></header>
+
 
 <!-- ===== ヒーロー ===== -->
 <style>
@@ -107,34 +104,34 @@
   .about .pill-link:hover{border-color:var(--orange);transform:translateY(-2px)}
   .about .pill-no{display:block;font-family:var(--en);font-size:11px;font-weight:700;letter-spacing:.16em;color:var(--orange);margin-bottom:4px}
   .about .pill-go{display:inline-block;margin-top:8px;font-size:13px;font-weight:700;color:var(--orange)}
-  .philo{margin-top:40px;background:var(--ink);color:#fff;border-radius:18px;padding:40px 38px;display:grid;grid-template-columns:1fr 1.1fr;gap:40px;scroll-margin-top:72px}
+  .philo{margin-top:40px;background:var(--bg2);color:var(--ink);border:1px solid var(--line);border-radius:18px;padding:40px 38px;display:grid;grid-template-columns:1fr 1.1fr;gap:40px;scroll-margin-top:72px}
   .philo .eyebrow{margin-bottom:10px}
   .philo-title{font-size:20px;font-weight:900;margin-bottom:6px}
   .philo-story .philo-catch{font-size:17px;font-weight:900;color:var(--orange);margin-bottom:16px;line-height:1.6}
-  .philo-story p{font-size:14px;color:#D6D3D1;line-height:1.95;max-width:none;margin-bottom:14px}
-  .philo-story .philo-end{color:#fff;font-weight:700;font-size:15px;margin-bottom:0}
-  .philo-list{display:flex;flex-direction:column;gap:18px}
-  .philo-list > div{display:flex;flex-direction:column;gap:6px;padding-bottom:18px;border-bottom:1px solid rgba(255,255,255,.14)}
+  .philo-story p{font-size:14px;color:var(--ink2);line-height:1.95;max-width:none;margin-bottom:14px}
+  .philo-story .philo-end{color:var(--ink);font-weight:700;font-size:15px;margin-bottom:0}
+  .philo-list{display:flex;flex-direction:column;gap:18px;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:24px 24px}
+  .philo-list > div{display:flex;flex-direction:column;gap:6px;padding-bottom:18px;border-bottom:1px solid var(--line)}
   .philo-list > div:last-child{border-bottom:none;padding-bottom:0}
   .philo-list dt{font-family:var(--en);font-size:12px;font-weight:700;letter-spacing:.16em;color:var(--orange)}
-  .philo-list dt small{font-family:var(--body);letter-spacing:.04em;color:#A8A29E;font-weight:500;margin-left:10px;font-size:11.5px}
-  .philo-list dd{font-size:14.5px;line-height:1.8;color:#fff}
+  .philo-list dt small{font-family:var(--body);letter-spacing:.04em;color:var(--sub);font-weight:500;margin-left:10px;font-size:11.5px}
+  .philo-list dd{font-size:14.5px;line-height:1.8;color:var(--ink)}
   .philo-list dd.big{font-size:21px;font-weight:900;letter-spacing:.03em}
   .philo-list .vis{display:block;font-size:16px;margin-bottom:6px}
-  .philo-list .exp{display:block;font-size:13.5px;color:#D6D3D1}
+  .philo-list .exp{display:block;font-size:13.5px;color:var(--ink2)}
   .values{list-style:none;display:flex;flex-direction:column;gap:12px;margin-top:2px}
   .values b{font-size:15.5px}
   .values span{font-family:var(--en);color:var(--orange);margin-right:8px;font-size:12px}
-  .values p{font-size:13px;color:#D6D3D1;line-height:1.8;margin-top:2px}
-  @media(max-width:720px){.about .two{grid-template-columns:1fr}.philo{grid-template-columns:1fr;padding:30px 22px;gap:28px}}
+  .values p{font-size:13px;color:var(--ink2);line-height:1.8;margin-top:2px}
+  @media(max-width:720px){.about .two{grid-template-columns:1fr}.philo{grid-template-columns:1fr;padding:26px 18px;gap:24px}.philo-list{padding:20px 18px}}
 </style>
 <section class="sec about" id="about"><div class="wrap">
   <div class="eyebrow">ABOUT</div>
   <h2>「人」と「仕事のやり方」から、<br>会社の可能性を動かす会社です。</h2>
   <p>中小企業の多くは、「人が採れない」「今いる人が日々の業務に追われている」という二つの悩みを抱えています。私たちレバレッジは、<strong>採用支援</strong>で人を増やし、<strong>AI業務効率化</strong>で仕事を減らす。この両方から、その課題を根っこから動かします。難しい言葉は使いません。福岡・北九州から、近くで、一緒に手を動かしながらお手伝いします。</p>
-  <div class="two" id="services">
-    <a class="pill pill-link" href="#recruit"><span class="pill-no">SERVICE 01</span><h3>採用支援</h3><p>採用代行（RPO）と求人媒体の販売。求人づくりから面接まで、採用の実務をまるごとお引き受けします。</p><span class="pill-go">くわしく →</span></a>
-    <a class="pill pill-link" href="#ai"><span class="pill-no">SERVICE 02</span><h3>AI業務効率化</h3><p>メール・手順書・日報・提案書・議事録。毎日の書類仕事を、AIで早く終わる仕組みに変えます。</p><span class="pill-go">くわしく →</span></a>
+  <div class="two">
+    <a class="pill pill-link" href="recruit.html"><span class="pill-no">SERVICE 01</span><h3>採用支援</h3><p>採用代行（RPO）と求人媒体の販売。求人づくりから面接まで、採用の実務をまるごとお引き受けします。</p><span class="pill-go">くわしく →</span></a>
+    <a class="pill pill-link" href="ai.html"><span class="pill-no">SERVICE 02</span><h3>AI業務効率化</h3><p>メール・手順書・日報・提案書・議事録。毎日の書類仕事を、AIで早く終わる仕組みに変えます。</p><span class="pill-go">くわしく →</span></a>
   </div>
 
   <div class="philo" id="philosophy">
@@ -162,7 +159,6 @@
   </div>
 </div></section>
 
-<!-- ===== 採用支援 ===== -->
 <style>
   .band{background:var(--bg);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
   .svc-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:26px}
@@ -173,116 +169,43 @@
   .svc-lead{font-size:15px;color:var(--ink2);max-width:40em;line-height:1.95}
   @media(max-width:720px){.svc-grid{grid-template-columns:1fr}}
 </style>
-<section class="sec band" id="recruit"><div class="wrap">
-  <div class="eyebrow">SERVICE 01 ｜ 採用支援</div>
-  <h2>採用代行（RPO）</h2>
-  <p class="svc-lead">「求人を出しても応募が来ない」「採用担当がいなくて手が回らない」。そんな会社の採用の“実行”を、まるごとお引き受けします。お客様は「会う・決める」だけに専念できます。</p>
-  <div class="svc-grid">
-    <div class="svc-card"><h3>採用代行（RPO）</h3><p>誰を採るかの設計から、求人作成・スカウト送信・応募者対応・面接の日程調整まで代行します。</p></div>
-    <div class="svc-card"><h3>求人原稿の作成・改善</h3><p>ターゲットに刺さる求人原稿を作成・改善。応募が集まる見せ方に整えます。</p></div>
-    <div class="svc-card"><h3>スカウト運用</h3><p>“待つ採用”から“攻める採用”へ。狙った人材へ直接アプローチします。</p></div>
-    <div class="svc-card"><h3>エージェントコントロール</h3><p>複数の人材紹介会社とのやり取りを、まとめて代行。窓口を一本化します。</p></div>
-    <div class="svc-card"><h3>一次面接の代行</h3><p>カジュアル面談や一次面接を代行。御社に合いそうな方だけを次の面接へお通しします。</p></div>
-  </div>
-  <p style="margin-top:22px"><a href="recruit.html" style="display:inline-block;color:var(--orange);font-weight:700;font-size:14.5px;text-decoration:none">採用代行について詳しく見る →</a></p>
-</div></section>
-
-<!-- ===== 求人媒体の販売 ===== -->
-<section class="sec" id="media"><div class="wrap">
-  <div class="eyebrow">SERVICE 01 ｜ 採用支援</div>
-  <h2>求人媒体の販売・選定・掲載サポート</h2>
-  <p class="svc-lead">「どの媒体に、どう出せばいいか分からない」——数ある求人媒体の中から、御社の採用に合うものを選び、販売から掲載・運用までサポートします。媒体まかせにせず、成果につながる出し方まで一緒に考えます。</p>
-  <div class="svc-grid">
-    <div class="svc-card"><h3>媒体の選定・ご提案</h3><p>採用したい職種・エリア・予算に合わせて、御社に最適な求人媒体を選んでご提案します。</p></div>
-    <div class="svc-card"><h3>媒体の販売・お手続き</h3><p>媒体の手配・販売からお手続きまで代行。はじめての媒体でも迷わず始められます。</p></div>
-    <div class="svc-card"><h3>掲載・運用サポート</h3><p>掲載作業はもちろん、反応を見ながらの原稿改善・運用まで継続してお手伝いします。</p></div>
-    <div class="svc-card"><h3>費用対効果の見える化</h3><p>応募数や採用単価を定期的にご報告。「出して終わり」にせず、成果を一緒に確かめます。</p></div>
-  </div>
-</div></section>
-
-<!-- ===== AI業務効率化 ===== -->
+<!-- ===== 業務内容（くわしくは各ページ） ===== -->
 <style>
-  .ai-sec{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-  .ai-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px}
-  .ai-grid .svc-card.more{border-style:dashed;background:transparent;box-shadow:none}
-  .ai-worry{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
-  .ai-worry span{background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:13px;color:var(--ink2)}
-  .ai-effect{margin-top:22px;display:flex;align-items:center;gap:16px;background:var(--bg);border:1px solid var(--line);border-left:3px solid var(--orange);border-radius:10px;padding:16px 20px}
-  .ai-effect b{font-size:26px;font-weight:900;color:var(--orange);white-space:nowrap;font-family:var(--disp)}
-  .ai-effect p{font-size:13.5px;color:var(--ink2);line-height:1.8}
-  .ai-sub{font-size:18px;font-weight:900;margin:44px 0 14px;padding-left:12px;border-left:4px solid var(--orange)}
-  .ba{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:22px 24px}
-  .ba-head{font-size:16px;font-weight:700;display:flex;align-items:center;gap:10px;margin-bottom:16px}
-  .ba-tag{background:var(--ink);color:#fff;font-size:11.5px;font-weight:700;border-radius:5px;padding:2px 9px}
-  .ba-body{display:grid;grid-template-columns:1fr 40px 1fr;gap:10px;align-items:stretch}
-  .ba-col{border-radius:12px;padding:16px 18px;display:flex;flex-direction:column;gap:8px}
-  .ba-col.before{background:var(--bg2);border:1px solid var(--line)}
-  .ba-col.after{background:var(--orange-soft);border:1.5px solid var(--orange)}
-  .ba-lbl{font-family:var(--en);font-size:11.5px;font-weight:700;letter-spacing:.12em;color:var(--sub)}
-  .after .ba-lbl{color:var(--orange)}
-  .ba-col p{font-size:13.5px;color:var(--ink2);line-height:1.8;flex:1}
-  .ba-num{font-size:14px;font-weight:700}
-  .ba-num b{font-size:32px;font-weight:900;font-family:var(--disp);margin:0 2px}
-  .after .ba-num b{color:var(--orange)}
-  .ba-arrow{display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:900;color:var(--orange)}
-  .ba-note{font-size:12px;color:var(--sub);margin-top:14px;line-height:1.7}
-  .aiflow{list-style:none;display:grid;grid-template-columns:repeat(6,1fr);gap:10px;counter-reset:none}
-  .aiflow li{position:relative;background:var(--bg);border:1px solid var(--line);border-top:3px solid var(--orange);border-radius:10px;padding:14px 12px 14px;display:flex;flex-direction:column;gap:3px}
-  .aiflow li:not(:last-child)::after{content:"";position:absolute;right:-9px;top:24px;width:8px;height:8px;border-top:2px solid var(--orange);border-right:2px solid var(--orange);transform:rotate(45deg);z-index:1}
-  .af-n{font-family:var(--en);font-weight:700;font-size:13px;color:var(--orange)}
-  .aiflow b{font-size:14.5px}
-  .aiflow small{font-size:11.5px;color:var(--orange);font-weight:700}
-  .aiflow p{font-size:12px;color:var(--sub);line-height:1.7;margin-top:3px}
-  @media(max-width:860px){.ai-grid{grid-template-columns:1fr 1fr}.aiflow{grid-template-columns:1fr 1fr 1fr}.aiflow li::after{display:none}}
-  @media(max-width:560px){.ba-body{grid-template-columns:1fr}.ba-arrow{transform:rotate(90deg);height:28px}.aiflow{grid-template-columns:1fr}.aiflow li{display:grid;grid-template-columns:28px 1fr;column-gap:8px}.aiflow li>*{grid-column:2}.aiflow .af-n{grid-column:1;grid-row:1/span 3}}
-  @media(max-width:560px){.ai-grid{grid-template-columns:1fr}.ai-effect{flex-direction:column;align-items:flex-start;gap:4px}}
+  .svc2{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:26px}
+  .svc-big{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:18px;padding:28px 28px 24px;background:var(--bg);text-decoration:none;color:inherit;transition:border-color .2s,transform .2s,box-shadow .2s}
+  .svc-big:hover{border-color:var(--orange);transform:translateY(-3px);box-shadow:0 10px 26px rgba(28,25,23,.08)}
+  .svc-big .no{font-family:var(--en);font-size:11.5px;font-weight:700;letter-spacing:.16em;color:var(--orange)}
+  .svc-big h3{font-size:24px;font-weight:900;margin:4px 0 10px}
+  .svc-big > p{font-size:14px;color:var(--ink2);line-height:1.9}
+  .svc-big ul{list-style:none;margin:16px 0 18px;display:flex;flex-wrap:wrap;gap:6px}
+  .svc-big li{font-size:12.5px;background:var(--bg2);border:1px solid var(--line);border-radius:999px;padding:4px 12px;color:var(--ink2)}
+  .svc-big .pr{margin-top:auto;padding-top:16px;border-top:1px dashed var(--line);font-size:13px;color:var(--sub)}
+  .svc-big .pr b{font-size:22px;font-weight:900;color:var(--ink);margin:0 4px}
+  .svc-big .go{display:inline-block;margin-top:14px;font-weight:700;color:var(--orange);font-size:14.5px}
+  @media(max-width:760px){.svc2{grid-template-columns:1fr}.svc-big{padding:24px 22px 20px}.svc-big h3{font-size:21px}}
 </style>
-<section class="sec ai-sec" id="ai"><div class="wrap">
-  <div class="eyebrow">SERVICE 02</div>
-  <h2>AI業務効率化</h2>
-  <p class="svc-lead">毎日の書類やメールに追われて、本業の時間が足りない。AIを使いたいが、何から始めればいいか分からない。そんな会社に、<strong>御社のやり方に合わせた「AIで早く終わる仕組み」</strong>を作ってお渡しします。導入して終わりではなく、社内に定着するまで近くで伴走します。</p>
-  <div class="ai-worry">
-    <span>書類やメールに追われている</span><span>何から始めればいいか分からない</span><span>社内に詳しい人がいない</span><span>入れても使われない</span>
+<section class="sec band" id="services"><div class="wrap">
+  <div class="eyebrow">SERVICE</div>
+  <h2>業務内容</h2>
+  <p class="svc-lead">「人を採る」採用支援と、「仕事を減らす」AI業務効率化。それぞれ、くわしいページでご覧いただけます。</p>
+  <div class="svc2">
+    <a class="svc-big" href="recruit.html">
+      <span class="no">SERVICE 01</span>
+      <h3>採用支援</h3>
+      <p>求人を出しても応募が来ない、採用担当がいない。そんな会社の採用の実務を、まるごとお引き受けします。</p>
+      <ul><li>採用代行（RPO）</li><li>求人原稿の作成・改善</li><li>スカウト運用</li><li>求人媒体の販売・掲載</li></ul>
+      <div class="pr">月額<b>15万円〜</b>（税別）・成果報酬なし</div>
+      <span class="go">採用支援をくわしく見る →</span>
+    </a>
+    <a class="svc-big" href="ai.html">
+      <span class="no">SERVICE 02</span>
+      <h3>AI業務効率化</h3>
+      <p>毎日の書類やメールに追われている会社に、御社のやり方に合わせた「AIで早く終わる仕組み」を作ってお渡しします。</p>
+      <ul><li>メール</li><li>手順書・マニュアル</li><li>日報</li><li>提案書</li><li>議事録</li></ul>
+      <div class="pr">5つから2つ選んで<b>30万円</b>（税別）</div>
+      <span class="go">AI業務効率化をくわしく見る →</span>
+    </a>
   </div>
-  <div class="ai-grid">
-    <div class="svc-card"><h3>メール</h3><p>お客さまへの返信や案内文の下書きを、会社の言い方でAIが作ります。</p></div>
-    <div class="svc-card"><h3>手順書・マニュアル</h3><p>手順書を整え、社員が「これどうするの？」と聞けば答える窓口を作ります。</p></div>
-    <div class="svc-card"><h3>日報</h3><p>毎日の日報を入れるだけで、週報・月報はAIがまとめます。紙の日報の写真から表を作ることもできます。</p></div>
-    <div class="svc-card"><h3>提案書</h3><p>商談のメモから、提案書の骨組みと下書きを作ります。</p></div>
-    <div class="svc-card"><h3>議事録</h3><p>会議の録音から議事録を作り、「誰が・いつまでに・何を」の表まで仕上げます。</p></div>
-    <div class="svc-card more"><h3>業務自動化ツールの開発・その他</h3><p>5つ以外のお仕事の仕組みづくりや、手作業を自動にする道具づくりもご相談ください。料金は別にお見積りします。</p></div>
-  </div>
-  <div class="ai-effect"><b>月6時間ほど</b><p>社員1人あたり、これくらいの時間が減る見込みです。<br>（聞き取りのあと、御社の場合の見込みをお伝えします。）</p></div>
-
-  <h3 class="ai-sub">たとえば、こう変わります</h3>
-  <div class="ba">
-    <div class="ba-head"><span class="ba-tag">例</span>運送会社の日報まとめ</div>
-    <div class="ba-body">
-      <div class="ba-col before">
-        <div class="ba-lbl">BEFORE　今まで</div>
-        <p>ドライバーの紙の日報を、事務の方が1枚ずつ見ながらパソコンの表に打ち込む。</p>
-        <div class="ba-num">月 <b>約20</b> 時間</div>
-      </div>
-      <div class="ba-arrow" aria-hidden="true">→</div>
-      <div class="ba-col after">
-        <div class="ba-lbl">AFTER　これから</div>
-        <p>日報をスマホで撮って送るだけ。AIが読み取って表にするので、事務の方は確かめて直すだけ。</p>
-        <div class="ba-num">月 <b>約5</b> 時間</div>
-      </div>
-    </div>
-    <p class="ba-note">※ 実績ではなく、考え方を伝えるための例です。減る時間は会社ごとに違います（推測です。）。無料相談のあと、御社の場合の見込みをお伝えします。</p>
-  </div>
-
-  <h3 class="ai-sub">相談から導入までの流れ</h3>
-  <ol class="aiflow">
-    <li><span class="af-n">1</span><b>無料相談</b><small>30分・メールで受付</small><p>お困りごとを伺い、AIで減らせそうかをお伝えします。</p></li>
-    <li><span class="af-n">2</span><b>聞き取り</b><small>今のやり方を確認</small><p>どの仕事に、月何時間かかっているかを一緒に測ります。</p></li>
-    <li><span class="af-n">3</span><b>ご提案</b><small>お見積り</small><p>どの仕事で月何時間減るかと、費用をお伝えします。</p></li>
-    <li><span class="af-n">4</span><b>仕組みづくり</b><small>御社の書式に合わせて</small><p>AIの仕組みと手順書を作り、社員の方へ説明します。</p></li>
-    <li><span class="af-n">5</span><b>試し運転</b><small>2週間</small><p>実際に使い、減った時間を確かめながら直します。</p></li>
-    <li><span class="af-n">6</span><b>本番</b><small>ご希望でサポート</small><p>毎日の仕事で使います。月額サポートで定着まで伴走。</p></li>
-  </ol>
-  <p style="margin-top:22px"><a href="#price-ai" style="display:inline-block;color:var(--orange);font-weight:700;font-size:14.5px;text-decoration:none">AI業務効率化の料金を見る →</a></p>
 </div></section>
 
 <!-- ===== 進め方 ===== -->
@@ -299,7 +222,7 @@
   .promise p{font-size:13px;color:var(--ink2);line-height:1.8}
   @media(max-width:720px){.steps{grid-template-columns:1fr;gap:14px}.step{border-right:none!important;border-left:2px solid var(--line)}.promise{grid-template-columns:1fr}}
 </style>
-<section class="sec band"><div class="wrap">
+<section class="sec"><div class="wrap">
   <div class="eyebrow">HOW IT WORKS</div>
   <h2>進め方</h2>
   <div class="steps">
@@ -315,71 +238,6 @@
     <div><h4>減らなければ、直します（AI業務効率化）</h4><p>手順どおり使って時間が減らなければ、1か月無料で直します。</p></div>
     <div><h4>近くで付き添います</h4><p>福岡・北九州から、御社に伺ってお手伝いします。オンラインでのご相談もできます。</p></div>
   </div>
-</div></section>
-
-<!-- ===== 料金 ===== -->
-<style>
-  .price-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:26px}
-  .price-card{border:1px solid var(--line);border-radius:16px;padding:22px 26px;background:var(--bg)}
-  .price-card .cap{font-size:13px;font-weight:700;color:var(--orange);letter-spacing:.06em;margin-bottom:10px}
-  .price-card .badge{display:inline-block;background:var(--orange-soft);color:var(--orange);font-size:11.5px;font-weight:700;padding:4px 10px;border-radius:999px;margin-bottom:10px;letter-spacing:.03em}
-  .price-card .amt{font-family:var(--disp);font-weight:900;letter-spacing:.01em;margin:6px 0 0;line-height:1.1;display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 6px}
-  .price-card .amt .mo{font-size:15px;font-weight:700;color:var(--ink2)}
-  .price-card .amt .yen{font-size:34px;white-space:nowrap}
-  .price-card .amt small{font-size:12.5px;font-weight:700;color:var(--sub)}
-  .price-card .desc{font-size:13.5px;color:var(--ink2);line-height:1.8;margin-top:10px}
-  .price-card ul{margin-top:12px;padding-left:0;list-style:none}
-  .price-card li{font-size:13px;color:var(--sub);line-height:1.9;padding-left:18px;position:relative}
-  .price-card li::before{content:"";position:absolute;left:0;top:11px;width:7px;height:7px;border-radius:2px;background:var(--orange)}
-  .price-note{font-size:12px;color:var(--sub);margin-top:16px;line-height:1.7}
-  .sub-fee{margin-top:14px;padding-top:14px;border-top:1px dashed var(--line);font-size:13px;color:var(--ink2);line-height:1.8}
-  .sub-fee b{color:var(--ink)}
-  .price-grid.three{grid-template-columns:1fr}
-  .price-h{font-size:17px;font-weight:900;margin:34px 0 10px;padding-left:12px;border-left:4px solid var(--orange);scroll-margin-top:72px}
-  #price .price-h:first-of-type{margin-top:4px}
-  @media(max-width:720px){.price-grid{grid-template-columns:1fr}}
-</style>
-<section class="sec" id="price"><div class="wrap">
-  <div class="eyebrow">PRICING</div>
-  <h2>料金</h2>
-  <h3 class="price-h">採用代行（RPO）</h3>
-  <p style="font-size:15px;color:var(--ink2);line-height:1.95;max-width:42em">業務範囲に応じて3つのプランからお選びいただけます。すべて月額固定・成果報酬なし。採用人数が増えても費用は膨らみません。</p>
-  <div class="price-grid three">
-    <div class="price-card">
-      <div class="cap">スタンダード</div>
-      <div class="amt"><span class="mo">月額</span><span class="yen">15万円</span><small>（税別）</small></div>
-      <div class="desc">運用代行プラン。求人票・スカウト文の作成、ターゲット選定・配信代行、応募者対応・定例MTGまで。</div>
-    </div>
-    <div class="price-card">
-      <div class="cap">プレミアム</div>
-      <div class="amt"><span class="mo">月額</span><span class="yen">20万円</span><small>（税別）</small></div>
-      <div class="desc">スタンダードの内容すべてに加え、一次面接の同席・代行、選考確度のフィードバック。</div>
-    </div>
-    <div class="price-card">
-      <div class="cap">フルサポート</div>
-      <div class="amt"><span class="mo">月額</span><span class="yen">25万円</span><small>（税別）</small></div>
-      <div class="desc">プレミアムの内容すべてに加え、エージェントコントロール（複数紹介会社の窓口を一本化）。</div>
-    </div>
-  </div>
-  <p class="price-note">※ 別途、初期費用5万円（新しい職種での新規ご契約時のみ）。求人媒体の掲載費用など実費は別途かかる場合があります。</p>
-  <p style="margin-top:14px"><a href="recruit.html#price" style="display:inline-block;color:var(--orange);font-weight:700;font-size:14.5px;text-decoration:none">採用代行の料金を詳しく見る →</a></p>
-
-  <h3 class="price-h" id="price-ai">AI業務効率化</h3>
-  <div class="price-grid">
-    <div class="price-card">
-      <div class="cap">仕組みづくり</div>
-      <div class="amt"><span class="mo">5つから2つ選んで</span><span class="yen">30万円</span><small>（税別）</small></div>
-      <div class="desc">メール・手順書とマニュアル・日報・提案書・議事録の5つから、2つを選んで御社用に作ります。</div>
-      <ul><li>聞き取りと、今かかっている時間の確認</li><li>御社の書式に合わせたAIの仕組みづくり</li><li>使い方の手順書と、社員の方への説明</li><li>試しに使って、減った時間を一緒に確認</li></ul>
-    </div>
-    <div class="price-card">
-      <div class="cap">月額サポート（ご希望の方）</div>
-      <div class="amt"><span class="mo">月額</span><span class="yen">2万円</span><small>（税別）</small></div>
-      <div class="desc">作ったあとも安心。「使われなくなる」を防ぎます。</div>
-      <ul><li>月1回の訪問</li><li>質問し放題</li><li>ひな形の手直し</li><li>新しい社員の方への説明</li></ul>
-    </div>
-  </div>
-  <p class="price-note">※ 5つ以外のお仕事の仕組みづくりは、別にお見積りします。</p>
 </div></section>
 
 <!-- ===== 私たちのチーム ===== -->
@@ -447,7 +305,7 @@
     <details><summary>相談だけでも大丈夫ですか？</summary><div class="a">はい、大丈夫です。30分の無料相談では、お困りごとを伺って「できること・費用」をお伝えするだけです。無理な売り込みはいたしません。</div></details>
     <details><summary>AIにくわしい社員がいなくても使えますか？</summary><div class="a">はい。社員の方が手順どおりに使えるよう、使い方の手順書をお渡しし、説明の時間も取ります。作ったあとの質問は、月額サポートで何度でも受け付けます。</div></details>
     <details><summary>会社の情報をAIに入れても大丈夫ですか？</summary><div class="a">入れてよい情報と入れない情報を、最初に御社と一緒に決めます。決めたルールは手順書に書き、社員の方にもお伝えします。</div></details>
-    <details><summary>費用はどれくらいかかりますか？</summary><div class="a">採用代行は月15万円から（税別）、AI業務効率化は5つの仕事から2つを選んで30万円（税別）です。くわしくは<a href="#price" style="color:var(--orange)">料金</a>をご覧ください。お見積りで決めた金額を超えて請求することはありません。</div></details>
+    <details><summary>費用はどれくらいかかりますか？</summary><div class="a">採用代行は月15万円から（税別）、AI業務効率化は5つの仕事から2つを選んで30万円（税別）です。くわしくは<a href="recruit.html#price" style="color:var(--orange)">採用支援の料金</a>・<a href="ai.html#price-ai" style="color:var(--orange)">AI業務効率化の料金</a>をご覧ください。お見積りで決めた金額を超えて請求することはありません。</div></details>
     <details><summary>北九州以外の会社でも頼めますか？</summary><div class="a">福岡県内であれば伺ってお手伝いします。それ以外の地域は、オンラインでのご相談・お手伝いができます。</div></details>
   </div>
 </div></section>
