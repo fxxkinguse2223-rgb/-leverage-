@@ -107,20 +107,26 @@
   .about .pill-link:hover{border-color:var(--orange);transform:translateY(-2px)}
   .about .pill-no{display:block;font-family:var(--en);font-size:11px;font-weight:700;letter-spacing:.16em;color:var(--orange);margin-bottom:4px}
   .about .pill-go{display:inline-block;margin-top:8px;font-size:13px;font-weight:700;color:var(--orange)}
-  .philo{margin-top:40px;background:var(--ink);color:#fff;border-radius:18px;padding:34px 34px 30px;display:grid;grid-template-columns:.9fr 1.3fr;gap:28px}
-  .philo .eyebrow{margin-bottom:12px}
-  .philo .name-mean{font-size:14px;color:#D6D3D1;line-height:1.9;max-width:none}
-  .philo .name-mean b{display:block;color:#fff;font-size:16px;margin-bottom:4px}
-  .philo-list{display:flex;flex-direction:column;gap:16px}
-  .philo-list > div{display:grid;grid-template-columns:76px 1fr;gap:12px;align-items:baseline;padding-bottom:14px;border-bottom:1px solid rgba(255,255,255,.14)}
+  .philo{margin-top:40px;background:var(--ink);color:#fff;border-radius:18px;padding:40px 38px;display:grid;grid-template-columns:1fr 1.1fr;gap:40px;scroll-margin-top:72px}
+  .philo .eyebrow{margin-bottom:10px}
+  .philo-title{font-size:20px;font-weight:900;margin-bottom:6px}
+  .philo-story .philo-catch{font-size:17px;font-weight:900;color:var(--orange);margin-bottom:16px;line-height:1.6}
+  .philo-story p{font-size:14px;color:#D6D3D1;line-height:1.95;max-width:none;margin-bottom:14px}
+  .philo-story .philo-end{color:#fff;font-weight:700;font-size:15px;margin-bottom:0}
+  .philo-list{display:flex;flex-direction:column;gap:18px}
+  .philo-list > div{display:flex;flex-direction:column;gap:6px;padding-bottom:18px;border-bottom:1px solid rgba(255,255,255,.14)}
   .philo-list > div:last-child{border-bottom:none;padding-bottom:0}
   .philo-list dt{font-family:var(--en);font-size:12px;font-weight:700;letter-spacing:.16em;color:var(--orange)}
+  .philo-list dt small{font-family:var(--body);letter-spacing:.04em;color:#A8A29E;font-weight:500;margin-left:10px;font-size:11.5px}
   .philo-list dd{font-size:14.5px;line-height:1.8;color:#fff}
-  .philo-list dd.big{font-size:19px;font-weight:900;letter-spacing:.03em}
-  .values{list-style:none;display:flex;flex-wrap:wrap;gap:8px 22px}
-  .values li{font-weight:700}
-  .values span{font-family:var(--en);color:var(--orange);margin-right:6px;font-size:12px}
-  @media(max-width:720px){.about .two{grid-template-columns:1fr}.philo{grid-template-columns:1fr;padding:28px 22px;gap:18px}.philo-list > div{grid-template-columns:1fr;gap:2px}}
+  .philo-list dd.big{font-size:21px;font-weight:900;letter-spacing:.03em}
+  .philo-list .vis{display:block;font-size:16px;margin-bottom:6px}
+  .philo-list .exp{display:block;font-size:13.5px;color:#D6D3D1}
+  .values{list-style:none;display:flex;flex-direction:column;gap:12px;margin-top:2px}
+  .values b{font-size:15.5px}
+  .values span{font-family:var(--en);color:var(--orange);margin-right:8px;font-size:12px}
+  .values p{font-size:13px;color:#D6D3D1;line-height:1.8;margin-top:2px}
+  @media(max-width:720px){.about .two{grid-template-columns:1fr}.philo{grid-template-columns:1fr;padding:30px 22px;gap:28px}}
 </style>
 <section class="sec about" id="about"><div class="wrap">
   <div class="eyebrow">ABOUT</div>
@@ -131,15 +137,27 @@
     <a class="pill pill-link" href="#ai"><span class="pill-no">SERVICE 02</span><h3>AI業務効率化</h3><p>メール・手順書・日報・提案書・議事録。毎日の書類仕事を、AIで早く終わる仕組みに変えます。</p><span class="pill-go">くわしく →</span></a>
   </div>
 
-  <div class="philo">
-    <div class="philo-head">
+  <div class="philo" id="philosophy">
+    <div class="philo-story">
       <div class="eyebrow">PHILOSOPHY</div>
-      <p class="name-mean"><b>社名の由来は「てこの原理」。</b>小さな力でも、使い方しだいで大きな成果を生む。私たちは、その「支点」になります。</p>
+      <h3 class="philo-title">社名に込めた想い</h3>
+      <p class="philo-catch">レバレッジ ―― 小さな力で、世界を動かせ。</p>
+      <p>「レバレッジ(leverage)」とは、てこの原理。<br>"支点さえあれば、小さな力でも、巨大なものを動かせる"という原理です。</p>
+      <p>――規模が小さいから。人が足りないから。リソースがないから。<br>そんな理由で、挑戦をあきらめる会社を、一社でも減らしたい。</p>
+      <p>限られた力しかなくても、使い方次第で、成果は何倍にもなる。<br>私たちは、その"支点"になります。</p>
+      <p>採用で、人の可能性を解き放つ。<br>AIで、企業の力を何倍にも増幅させる。<br>お客様の挑戦に、最大の推進力を。</p>
+      <p class="philo-end">小さな力が、大きな成果を生む。<br>その瞬間を、私たちは本気で信じている。</p>
     </div>
     <dl class="philo-list">
-      <div><dt>MISSION</dt><dd class="big">小さな力を、最大の成果に変える。</dd></div>
-      <div><dt>VISION</dt><dd>規模や環境を言い訳にせず、すべての企業が全力で挑戦できる世界へ。</dd></div>
-      <div><dt>VALUE</dt><dd><ol class="values"><li><span>01</span>本気で動かす</li><li><span>02</span>期待を超える</li><li><span>03</span>挑戦を止めない</li></ol></dd></div>
+      <div><dt>MISSION<small>ミッション</small></dt><dd class="big">小さな力を、最大の成果に変える。</dd></div>
+      <div><dt>VISION<small>ビジョン</small></dt><dd><b class="vis">規模や環境を言い訳にせず、すべての企業が全力で挑戦できる世界へ。</b><span class="exp">リソースの差が、挑戦の差にならないように。<br>私たちは、企業の可能性を爆発させる"てこ"であり続けます。</span></dd></div>
+      <div><dt>VALUE<small>大切にする3つの価値観</small></dt><dd>
+        <ol class="values">
+          <li><b><span>01</span>本気で動かす</b><p>評論家にはならない。お客様の課題に飛び込み、結果が動くまで食らいつく。</p></li>
+          <li><b><span>02</span>期待を超える</b><p>言われたことをやるだけでは、価値にならない。お客様が想像していた一歩先まで届けて、「頼んでよかった」を生み出す。</p></li>
+          <li><b><span>03</span>挑戦を止めない</b><p>現状維持は後退。お客様と共に、自分たち自身も、常に次の高みへ挑み続ける。</p></li>
+        </ol>
+      </dd></div>
     </dl>
   </div>
 </div></section>
