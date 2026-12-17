@@ -1,0 +1,38 @@
+/* =====================================================
+   株式会社レバレッジ HP 共通の設定
+   ここだけ書き換えればOKです。
+   ===================================================== */
+
+// 「メールで無料相談する」ボタンの宛先（2人に同時に届きます）
+// 宛先を変えたいときは、ここだけ書き換えてください。
+const CONTACT_MAILS = 'r.kuboyama@leverage-jp.com,k.nakamura@leverage-jp.com';
+
+/* ---- ここから下はさわらなくてOK ---- */
+document.addEventListener('DOMContentLoaded', () => {
+  // 「メールで無料相談する」ボタンの行き先
+  const mail = 'mailto:' + CONTACT_MAILS +
+    '?subject=' + encodeURIComponent('【HPより】無料相談のお申し込み') +
+    '&body=' + encodeURIComponent('会社名：\nお名前：\nご相談内容（採用／AI業務効率化／その他）：\n');
+  document.querySelectorAll('[data-form]').forEach(a => {
+    a.href = mail;
+  });
+
+  // コピーライトの年（毎年自動で変わる）
+  document.querySelectorAll('[data-year]').forEach(el => {
+    el.textContent = new Date().getFullYear();
+  });
+
+  // ページ内リンクのなめらかスクロール（ヘッダーの高さ分ずらす）
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+      const id = a.getAttribute('href');
+      if (id.length < 2) return;
+      const t = document.querySelector(id);
+      if (!t) return;
+      e.preventDefault();
+      const y = t.getBoundingClientRect().top + window.scrollY - 56;
+      window.scrollTo({ top: y, behavior: 'smooth' });
+      history.replaceState(null, '', id);
+    });
+  });
+});
