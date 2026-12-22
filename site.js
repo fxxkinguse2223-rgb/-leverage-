@@ -113,7 +113,9 @@ document.addEventListener('DOMContentLoaded', () => {
         v.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + encodeURIComponent(yt) + '?autoplay=1&rel=0" title="' + (v.dataset.title || '動画') + '" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';
       });
     } else if (mp4) {
-      v.innerHTML = '<video src="' + mp4 + '" controls preload="metadata" playsinline></video>';
+      const poster = (v.dataset.poster || '').trim();
+      // 押すまで動画は読み込まない（ページを重くしないため）
+      v.innerHTML = '<video src="' + mp4 + '" controls preload="none" playsinline' + (poster ? ' poster="' + poster + '"' : '') + '></video>';
     } else {
       v.remove(); // 動画がまだないカードは、枠を出さない
     }

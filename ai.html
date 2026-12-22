@@ -162,10 +162,11 @@
     ・YouTubeに上げた場合：そのカードの data-youtube="" の "" の中に、動画のID（URLの v= のうしろの英数字）を入れる
         例）https://www.youtube.com/watch?v=AbC123xyz → data-youtube="AbC123xyz"
     ・動画ファイルを置く場合：videos フォルダに入れて、data-mp4="videos/mail.mp4" のように書く
+      （最初に見せる絵は data-poster="videos/mail-poster.jpg" のように書く）
     何も入れていないカードは、動画の枠そのものが出ません（文字だけのカードのまま）。
   -->
   <div class="ai-grid">
-    <div class="svc-card"><div class="vid" data-youtube="" data-mp4="" data-title="メール"></div><h3>メール</h3><p>お客さまへの返信や案内文の下書きを、会社の言い方でAIが作ります。</p></div>
+    <div class="svc-card"><div class="vid" data-youtube="" data-mp4="videos/mail.mp4" data-poster="videos/mail-poster.jpg" data-title="メール"></div><h3>メール</h3><p>お客さまへの返信や案内文の下書きを、会社の言い方でAIが作ります。</p></div>
     <div class="svc-card"><div class="vid" data-youtube="" data-mp4="" data-title="手順書・マニュアル"></div><h3>手順書・マニュアル</h3><p>手順書を整え、社員が「これどうするの？」と聞けば答える窓口を作ります。</p></div>
     <div class="svc-card"><div class="vid" data-youtube="" data-mp4="" data-title="日報"></div><h3>日報</h3><p>社員はスマホの入力画面から日報を出すだけ。答えは表に自動でたまり、週報・月報はAIがまとめます。</p></div>
     <div class="svc-card"><div class="vid" data-youtube="" data-mp4="" data-title="提案書"></div><h3>提案書</h3><p>商談のメモから、提案書の骨組みと下書きを作ります。</p></div>
@@ -355,6 +356,6 @@
 </div></footer>
 
 <script src="budoux.js?v=1"></script>
-<script src="site.js?v=7"></script>
+<script src="site.js?v=8"></script>
 </body>
 </html>
