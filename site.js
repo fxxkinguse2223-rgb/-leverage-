@@ -91,7 +91,7 @@ document.addEventListener('DOMContentLoaded', () => {
       Array.from(w.children).forEach(el => {
         if (el.tagName === 'STYLE') return;
         // カードが並ぶ所は1枚ずつ
-        const grid = el.matches('.svc2,.svc-grid,.ai-grid,.team,.price-grid,.promise,.steps,.aiflow,.two,.vid-grid');
+        const grid = el.matches('.svc2,.svc-grid,.ai-grid,.team,.price-grid,.promise,.steps,.aiflow,.two');
         const targets = grid ? Array.from(el.children) : [el];
         targets.forEach(t => { t.classList.add('rv'); t.style.setProperty('--d', Math.min(i++, 5) * 0.06 + 's'); items.push(t); });
       });
@@ -115,7 +115,7 @@ document.addEventListener('DOMContentLoaded', () => {
     } else if (mp4) {
       v.innerHTML = '<video src="' + mp4 + '" controls preload="metadata" playsinline></video>';
     } else {
-      v.innerHTML = '<div class="soon"><i>▶</i>動画は準備中です</div>';
+      v.remove(); // 動画がまだないカードは、枠を出さない
     }
   });
 

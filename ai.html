@@ -76,7 +76,6 @@
     <p class="lead">メール・手順書・日報・提案書・議事録。御社のやり方に合わせて「AIで早く終わる仕組み」を作り、社内に定着するまで北九州から近くで伴走します。</p>
     <div class="btns">
       <a href="#contact" class="btn btn-primary" data-form>無料相談（30分〜1時間）</a>
-      <a href="#price" class="btn btn-ghost">料金を見る</a>
     </div>
 </div></section>
 
@@ -144,19 +143,13 @@
   @media(max-width:560px){.ba-body{grid-template-columns:1fr}.ba-arrow{transform:rotate(90deg);height:28px}.aiflow{grid-template-columns:1fr}.aiflow li{display:grid;grid-template-columns:28px 1fr;column-gap:8px}.aiflow li>*{grid-column:2}.aiflow .af-n{grid-column:1;grid-row:1/span 3}}
   @media(max-width:560px){.ai-grid{grid-template-columns:1fr}.ai-effect{flex-direction:column;align-items:flex-start;gap:4px}}
   /* 動画で見る */
-  .vid-lead{font-size:14px;color:var(--ink2);margin:-6px 0 16px}
-  .vid-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-  .vid-card{margin:0}
-  .vid-card figcaption{font-size:14px;font-weight:700;margin-top:8px;display:flex;align-items:center;gap:8px}
-  .vid-card figcaption::before{content:"";width:7px;height:7px;border-radius:2px;background:var(--orange)}
-  .vid{position:relative;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:var(--bg2);border:1px solid var(--line)}
+  .vid{position:relative;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:var(--bg2);border:1px solid var(--line);margin:-4px -6px 14px}
+  .vid:empty{display:none}
   .vid iframe,.vid video,.vid img{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover}
   .vid .soon{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;color:var(--sub);font-size:13px}
   .vid .soon i{width:44px;height:44px;border-radius:50%;border:2px solid var(--line);display:flex;align-items:center;justify-content:center;font-style:normal;color:var(--orange);font-size:16px}
   .vid button.play{position:absolute;inset:0;border:0;background:none;cursor:pointer}
   .vid button.play::after{content:"▶";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:58px;height:58px;border-radius:50%;background:var(--orange);color:#fff;font-size:20px;display:flex;align-items:center;justify-content:center;padding-left:4px;box-shadow:0 6px 18px rgba(0,0,0,.25)}
-  @media(max-width:900px){.vid-grid{grid-template-columns:1fr 1fr}}
-  @media(max-width:560px){.vid-grid{gap:12px}.vid-card figcaption{font-size:13px}}
 </style>
 <section class="sec ai-sec" id="ai"><div class="wrap">
   <div class="eyebrow">WHAT WE DO</div>
@@ -165,32 +158,21 @@
   <div class="ai-worry">
     <span>書類やメールに追われている</span><span>何から始めればいいか分からない</span><span>社内に詳しい人がいない</span><span>入れても使われない</span>
   </div>
+  <!-- ▼ 動画の入れ方（下の5つのカードそれぞれに入れられます）
+    ・YouTubeに上げた場合：そのカードの data-youtube="" の "" の中に、動画のID（URLの v= のうしろの英数字）を入れる
+        例）https://www.youtube.com/watch?v=AbC123xyz → data-youtube="AbC123xyz"
+    ・動画ファイルを置く場合：videos フォルダに入れて、data-mp4="videos/mail.mp4" のように書く
+    何も入れていないカードは、動画の枠そのものが出ません（文字だけのカードのまま）。
+  -->
   <div class="ai-grid">
-    <div class="svc-card"><h3>メール</h3><p>お客さまへの返信や案内文の下書きを、会社の言い方でAIが作ります。</p></div>
-    <div class="svc-card"><h3>手順書・マニュアル</h3><p>手順書を整え、社員が「これどうするの？」と聞けば答える窓口を作ります。</p></div>
-    <div class="svc-card"><h3>日報</h3><p>社員はスマホの入力画面から日報を出すだけ。答えは表に自動でたまり、週報・月報はAIがまとめます。</p></div>
-    <div class="svc-card"><h3>提案書</h3><p>商談のメモから、提案書の骨組みと下書きを作ります。</p></div>
-    <div class="svc-card"><h3>議事録</h3><p>会議の文字起こし（話した言葉を文字にしたもの）から議事録を作り、「誰が・いつまでに・何を」まで仕上げます。</p></div>
+    <div class="svc-card"><div class="vid" data-youtube="" data-mp4="" data-title="メール"></div><h3>メール</h3><p>お客さまへの返信や案内文の下書きを、会社の言い方でAIが作ります。</p></div>
+    <div class="svc-card"><div class="vid" data-youtube="" data-mp4="" data-title="手順書・マニュアル"></div><h3>手順書・マニュアル</h3><p>手順書を整え、社員が「これどうするの？」と聞けば答える窓口を作ります。</p></div>
+    <div class="svc-card"><div class="vid" data-youtube="" data-mp4="" data-title="日報"></div><h3>日報</h3><p>社員はスマホの入力画面から日報を出すだけ。答えは表に自動でたまり、週報・月報はAIがまとめます。</p></div>
+    <div class="svc-card"><div class="vid" data-youtube="" data-mp4="" data-title="提案書"></div><h3>提案書</h3><p>商談のメモから、提案書の骨組みと下書きを作ります。</p></div>
+    <div class="svc-card"><div class="vid" data-youtube="" data-mp4="" data-title="議事録"></div><h3>議事録</h3><p>会議の文字起こし（話した言葉を文字にしたもの）から議事録を作り、「誰が・いつまでに・何を」まで仕上げます。</p></div>
     <div class="svc-card more"><h3>業務自動化ツールの開発・その他</h3><p>5つ以外のお仕事の仕組みづくりや、手作業を自動にする道具づくりもご相談ください。料金は別にお見積りします。</p></div>
   </div>
   <div class="ai-effect"><b>まず測ります</b><p>どれくらい時間が減るかは、会社ごとに違います。<br>聞き取りで今かかっている時間を一緒に測り、御社の場合の見込みをお伝えします。</p></div>
-
-  <!-- ===== 動画で見る（5本）=====
-    ▼ 動画の入れ方（どちらか1つ）
-    ・YouTubeに上げた場合：data-youtube="" の "" の中に、動画のID（URLの v= のうしろの英数字）を入れる
-        例）https://www.youtube.com/watch?v=AbC123xyz → data-youtube="AbC123xyz"
-    ・動画ファイルを置く場合：videos フォルダに入れて、data-mp4="videos/mail.mp4" のように書く
-    何も入れていない動画は「準備中」と表示されます。
-  -->
-  <h3 class="ai-sub" id="videos">動画で見る、5つの使い方</h3>
-  <p class="vid-lead">それぞれ数分の動画で、AIでどう早くなるかをご覧いただけます。</p>
-  <div class="vid-grid">
-    <figure class="vid-card"><div class="vid" data-youtube="" data-mp4="" data-title="メール"></div><figcaption>メール</figcaption></figure>
-    <figure class="vid-card"><div class="vid" data-youtube="" data-mp4="" data-title="手順書・マニュアル"></div><figcaption>手順書・マニュアル</figcaption></figure>
-    <figure class="vid-card"><div class="vid" data-youtube="" data-mp4="" data-title="日報"></div><figcaption>日報</figcaption></figure>
-    <figure class="vid-card"><div class="vid" data-youtube="" data-mp4="" data-title="提案書"></div><figcaption>提案書</figcaption></figure>
-    <figure class="vid-card"><div class="vid" data-youtube="" data-mp4="" data-title="議事録"></div><figcaption>議事録</figcaption></figure>
-  </div>
 
   <h3 class="ai-sub">たとえば、こう変わります</h3>
   <div class="ba">
