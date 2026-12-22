@@ -123,6 +123,16 @@
   .ba-arrow{display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:900;color:var(--orange)}
   .ba-note{font-size:12px;color:var(--sub);margin-top:14px;line-height:1.7}
   .ba + .ba{margin-top:16px}
+  .mflow-ttl{margin-top:20px;font-size:14px;font-weight:700;display:flex;align-items:center;gap:8px}
+  .mflow-ttl::before{content:"";width:7px;height:7px;border-radius:2px;background:var(--orange)}
+  .mflow{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:10px}
+  .mflow li{position:relative;background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:14px 14px 12px}
+  .mflow li:not(:last-child)::after{content:"→";position:absolute;right:-18px;top:50%;transform:translateY(-50%);color:var(--orange);font-weight:900;font-size:16px}
+  .mflow .mf-n{display:inline-flex;width:22px;height:22px;border-radius:50%;background:var(--orange);color:#fff;font-size:12px;font-weight:700;align-items:center;justify-content:center;font-family:var(--en)}
+  .mflow b{display:block;font-size:14px;margin:6px 0 4px}
+  .mflow p{font-size:12.5px;color:var(--ink2);line-height:1.75}
+  .mflow-note{margin-top:12px;font-size:12.5px;color:var(--sub);line-height:1.8}
+  @media(max-width:760px){.mflow{grid-template-columns:1fr;gap:20px}.mflow li:not(:last-child)::after{content:"↓";right:auto;left:50%;top:auto;bottom:-19px;transform:translateX(-50%)}}
   .aiflow{list-style:none;display:grid;grid-template-columns:repeat(6,1fr);gap:10px;counter-reset:none}
   .aiflow li{position:relative;background:var(--bg);border:1px solid var(--line);border-top:3px solid var(--orange);border-radius:10px;padding:14px 12px 14px;display:flex;flex-direction:column;gap:3px}
   .aiflow li:not(:last-child)::after{content:"";position:absolute;right:-9px;top:24px;width:8px;height:8px;border-top:2px solid var(--orange);border-right:2px solid var(--orange);transform:rotate(45deg);z-index:1}
@@ -193,9 +203,17 @@
       <div class="ba-arrow" aria-hidden="true">→</div>
       <div class="ba-col after">
         <div class="ba-lbl">AFTER　これから</div>
-        <p>届いたメールをAIが読み、会社の言い方で返信の下書きを作る。社員は確かめて、必要なら少し直して送るだけ。送るのは人で、AIが勝手に送ることはない。</p>
+        <p>AIが返信の下書きを作っておくので、社員は確かめて送るだけ。言葉づかいも会社でそろう。</p>
       </div>
     </div>
+    <div class="mflow-ttl">使う流れ</div>
+    <ol class="mflow">
+      <li><span class="mf-n">1</span><b>メールが届く</b><p>お客さまから、問い合わせや日程の相談のメールが届きます。</p></li>
+      <li><span class="mf-n">2</span><b>AIが下書きを作る</b><p>AIがメールを読み、会社の言い方で返信の下書きを作って、メールソフトの「下書き」に入れておきます。</p></li>
+      <li><span class="mf-n">3</span><b>社員が確かめる</b><p>下書きを開いて中身を確かめ、必要なら少し直します。</p></li>
+      <li><span class="mf-n">4</span><b>社員が送る</b><p>いつものOutlookやGmailから送ります。AIが勝手に送ることはありません。</p></li>
+    </ol>
+    <p class="mflow-note">強い苦情・お金や契約の話など、人が直接対応すべきメールは、AIは下書きを作らず「担当者が対応してください」と知らせます。</p>
   </div>
   <p class="ba-note">※ 減る時間は会社ごとに違うため、聞き取りで今かかっている時間を測ってからお伝えします。</p>
 
