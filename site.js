@@ -114,8 +114,12 @@ document.addEventListener('DOMContentLoaded', () => {
       });
     } else if (mp4) {
       const poster = (v.dataset.poster || '').trim();
-      // 押すまで動画は読み込まない（ページを重くしないため）
-      v.innerHTML = '<video src="' + mp4 + '" controls preload="none" playsinline' + (poster ? ' poster="' + poster + '"' : '') + '></video>';
+      // 押すまで動画は読み込まない（ページを重くしないため）。最初は表紙の絵と再生ボタンだけ
+      v.innerHTML = (poster ? '<img src="' + poster + '" alt="" loading="lazy">' : '') +
+        '<button class="play" type="button" aria-label="' + (v.dataset.title || '') + 'の動画を再生"></button>';
+      v.querySelector('.play').addEventListener('click', () => {
+        v.innerHTML = '<video src="' + mp4 + '" controls autoplay playsinline' + (poster ? ' poster="' + poster + '"' : '') + '></video>';
+      });
     } else {
       v.remove(); // 動画がまだないカードは、枠を出さない
     }
