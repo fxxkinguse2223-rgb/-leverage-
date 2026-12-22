@@ -9,6 +9,11 @@ const CONTACT_MAILS = 'r.kuboyama@leverage-jp.com,k.nakamura@leverage-jp.com';
 
 /* ---- ここから下はさわらなくてOK ---- */
 document.addEventListener('DOMContentLoaded', () => {
+  // スマホで日本語が変な所で改行されないように（言葉の切れ目でだけ改行する）
+  if (window.lvBudoux) {
+    document.querySelectorAll('section, .ft').forEach(el => { try { window.lvBudoux(el); } catch (e) {} });
+  }
+
   // 「メールで無料相談する」ボタンの行き先
   const mail = 'mailto:' + CONTACT_MAILS +
     '?subject=' + encodeURIComponent('【HPより】無料相談のお申し込み') +
@@ -50,7 +55,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   // 始まり画面：トップページを開いた最初の1回だけ（押すと飛ばせる）
-  const isTop = !!document.getElementById('about');
+  const isTop = document.body.dataset.page === 'home';
   let seen = false;
   try { seen = sessionStorage.getItem('lv_intro') === '1'; } catch (e) {}
   if (isTop && !calm && !seen && !location.hash) {
@@ -86,7 +91,7 @@ document.addEventListener('DOMContentLoaded', () => {
       Array.from(w.children).forEach(el => {
         if (el.tagName === 'STYLE') return;
         // カードが並ぶ所は1枚ずつ
-        const grid = el.matches('.svc2,.svc-grid,.ai-grid,.team,.price-grid,.promise,.steps,.aiflow,.two');
+        const grid = el.matches('.svc2,.svc-grid,.ai-grid,.team,.price-grid,.promise,.steps,.aiflow,.two,.vid-grid');
         const targets = grid ? Array.from(el.children) : [el];
         targets.forEach(t => { t.classList.add('rv'); t.style.setProperty('--d', Math.min(i++, 5) * 0.06 + 's'); items.push(t); });
       });
@@ -97,6 +102,22 @@ document.addEventListener('DOMContentLoaded', () => {
     }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
     items.forEach(t => io.observe(t));
   }
+
+
+  // 動画（AIページ）：YouTubeは押してから読み込む（ページを重くしないため）
+  document.querySelectorAll('.vid').forEach(v => {
+    const yt = (v.dataset.youtube || '').trim(), mp4 = (v.dataset.mp4 || '').trim();
+    if (yt) {
+      v.innerHTML = '<img src="https://i.ytimg.com/vi/' + encodeURIComponent(yt) + '/hqdefault.jpg" alt="" loading="lazy"><button class="play" type="button" aria-label="' + (v.dataset.title || '') + 'の動画を再生"></button>';
+      v.querySelector('.play').addEventListener('click', () => {
+        v.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + encodeURIComponent(yt) + '?autoplay=1&rel=0" title="' + (v.dataset.title || '動画') + '" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';
+      });
+    } else if (mp4) {
+      v.innerHTML = '<video src="' + mp4 + '" controls preload="metadata" playsinline></video>';
+    } else {
+      v.innerHTML = '<div class="soon"><i>▶</i>動画は準備中です</div>';
+    }
+  });
 
   // コピーライトの年（毎年自動で変わる）
   document.querySelectorAll('[data-year]').forEach(el => {

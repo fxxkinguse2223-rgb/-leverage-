@@ -26,9 +26,9 @@
   a{color:inherit}
   @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
-<link rel="stylesheet" href="common.css?v=5">
+<link rel="stylesheet" href="common.css?v=6">
 </head>
-<body>
+<body data-page="recruit">
 
 <!-- ===== ヘッダー（全ページ共通） ===== -->
 <header class="hdr" id="hdr"><div class="wrap">
@@ -45,11 +45,11 @@
         <a href="ai.html"><span class="no">SERVICE 02</span><b>AI業務効率化</b><small>メール・手順書・日報・提案書・議事録をAIで早く</small></a>
       </div>
     </div>
-    <a href="index.html#about">私たちについて</a>
-    <a href="index.html#team">メンバー</a>
-    <a href="index.html#faq">よくある質問</a>
-    <a href="index.html#company">会社概要</a>
-    <a href="#contact" class="hdr-cta">無料相談</a>
+    <a href="about.html">私たちについて</a>
+    <a href="team.html">メンバー</a>
+    <a href="faq.html">よくある質問</a>
+    <a href="company.html">会社概要</a>
+    <a href="contact.html" class="hdr-cta">無料相談</a>
   </nav>
 </div></header>
 
@@ -304,24 +304,30 @@
 
 </div></section>
 
-<!-- ===== フッター ===== -->
+
 <style>
   .ft{padding:28px 0;border-top:1px solid var(--line);background:var(--bg)}
   .ft .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  .ft-nav{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px}
+  .ft-nav a{color:var(--sub);text-decoration:none}
+  .ft-nav a:hover{color:var(--orange)}
   .ft .b{display:flex;align-items:center;gap:9px;font-weight:700;font-size:15px;text-decoration:none;color:var(--ink)}
   .ft .cp{font-family:var(--en);font-size:11px;color:var(--sub);letter-spacing:.08em}
   .ft .back{font-size:13px;color:var(--sub);text-decoration:none}
   .ft .back:hover{color:var(--orange)}
 </style>
 <footer class="ft"><div class="wrap">
-  <a class="b" href="index.html">
+  <a class="b" href="index.html" style="text-decoration:none">
     <svg width="22" height="20" viewBox="1 2 38 35" aria-hidden="true"><line x1="3" y1="30" x2="37" y2="14" stroke="var(--ink)" stroke-width="4" stroke-linecap="round"/><polygon points="22,21 15,35 29,35" fill="var(--orange)"/><rect x="29" y="4" width="8" height="8" fill="var(--orange)"/></svg>
     株式会社レバレッジ
   </a>
-  <a class="back" href="index.html">← トップページへ戻る</a>
+  <nav class="ft-nav" aria-label="フッターメニュー">
+    <a href="recruit.html">採用支援</a><a href="ai.html">AI業務効率化</a><a href="about.html">私たちについて</a><a href="team.html">メンバー</a><a href="faq.html">よくある質問</a><a href="company.html">会社概要</a><a href="contact.html">お問い合わせ</a>
+  </nav>
   <div class="cp">© <span data-year>2027</span> LEVERAGE Inc.</div>
 </div></footer>
 
-<script src="site.js?v=6"></script>
+<script src="budoux.js?v=1"></script>
+<script src="site.js?v=7"></script>
 </body>
 </html>

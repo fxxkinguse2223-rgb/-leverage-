@@ -77,3 +77,10 @@
 .anim .rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
 .anim .rv.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.anim .rv{opacity:1;transform:none;transition:none}.intro{display:none}}
+
+/* いま見ているページのメニューをオレンジに */
+.gnav > a[aria-current="page"]:not(.hdr-cta){color:var(--orange);font-weight:700}
+
+/* スマホの改行の調整 */
+.nw{white-space:nowrap}
+@media(max-width:600px){.hero .lead br,.hero .ask br{display:none}}

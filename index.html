@@ -5,35 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>株式会社レバレッジ｜採用支援とAI業務効率化（福岡・北九州）</title>
 <meta name="description" content="株式会社レバレッジは、福岡・北九州の中小企業に「採用支援」と「AI業務効率化」をお届けします。小さな力を、最大の成果に変える。まずは30分〜1時間、無料でご相談ください。">
-<meta property="og:title" content="株式会社レバレッジ｜採用支援とAI業務効率化">
+<meta property="og:title" content="株式会社レバレッジ｜採用支援とAI業務効率化（福岡・北九州）">
 <meta property="og:description" content="福岡・北九州の中小企業に、採用支援とAI業務効率化を。近くで付き添いながらお手伝いします。">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%221 2 38 35%22%3E%3Cline x1=%223%22 y1=%2230%22 x2=%2237%22 y2=%2214%22 stroke=%22%231C1917%22 stroke-width=%224%22 stroke-linecap=%22round%22/%3E%3Cpolygon points=%2222,21 15,35 29,35%22 fill=%22%23F26B1D%22/%3E%3Crect x=%2229%22 y=%224%22 width=%228%22 height=%228%22 fill=%22%23F26B1D%22/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<style>
-  /* レイアウト: 1カラムの縦スクロール。黒(#1C1917)×オレンジ(#F26B1D)、名刺と同じ世界観 */
-  :root{
-    --ink:#1C1917; --ink2:#44403C; --sub:#57534E;
-    --orange:#F26B1D; --orange-soft:#FDF0E7;
-    --bg:#FFFFFF; --bg2:#FAF8F6; --line:#E7E3DF;
-    --disp:"Noto Sans JP",system-ui,sans-serif;
-    --body:"Noto Sans JP",system-ui,sans-serif;
-    --en:"Space Grotesk",sans-serif;
-    color-scheme:light;
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  body{font-family:var(--body);color:var(--ink);background:var(--bg);line-height:1.8;-webkit-font-smoothing:antialiased;word-break:auto-phrase;overflow-wrap:break-word}
-  h1,h2,h3,h4{text-wrap:balance}
-  p{text-wrap:pretty}
-  .wrap{max-width:960px;margin:0 auto;padding:0 20px}
-  a{color:inherit}
-  @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style>
-<link rel="stylesheet" href="common.css?v=5">
+<link rel="stylesheet" href="site.css?v=1">
+<link rel="stylesheet" href="common.css?v=6">
 </head>
-<body>
+<body data-page="home">
 
 <!-- ===== ヘッダー（全ページ共通） ===== -->
 <header class="hdr" id="hdr"><div class="wrap">
@@ -50,30 +32,15 @@
         <a href="ai.html"><span class="no">SERVICE 02</span><b>AI業務効率化</b><small>メール・手順書・日報・提案書・議事録をAIで早く</small></a>
       </div>
     </div>
-    <a href="#about">私たちについて</a>
-    <a href="#team">メンバー</a>
-    <a href="#faq">よくある質問</a>
-    <a href="#company">会社概要</a>
-    <a href="#contact" class="hdr-cta">無料相談</a>
+    <a href="about.html">私たちについて</a>
+    <a href="team.html">メンバー</a>
+    <a href="faq.html">よくある質問</a>
+    <a href="company.html">会社概要</a>
+    <a href="contact.html" class="hdr-cta">無料相談</a>
   </nav>
 </div></header>
 
-
 <!-- ===== ヒーロー ===== -->
-<style>
-  .hero{background:var(--bg);border-bottom:1px solid var(--line);padding:64px 0 60px}
-  .hero .wrap{display:grid;grid-template-columns:1.3fr .9fr;gap:32px;align-items:center}
-  .hero .ask{font-size:14px;color:var(--sub);line-height:1.8;margin-bottom:14px;font-weight:500}
-  .hero .catch{font-family:var(--disp);font-size:clamp(30px,5vw,46px);font-weight:900;line-height:1.3;letter-spacing:.02em;text-wrap:balance}
-  .hero .catch .hl{color:var(--orange)}
-  .hero .lead{margin-top:18px;font-size:15.5px;color:var(--ink2);line-height:1.9;max-width:34em}
-  .hero .btns{margin-top:26px;display:flex;gap:12px;flex-wrap:wrap}
-  .btn{display:inline-block;padding:13px 26px;border-radius:999px;font-weight:700;font-size:14.5px;text-decoration:none}
-  .btn-primary{background:var(--orange);color:#fff}
-  .btn-ghost{border:1.5px solid var(--line);color:var(--ink)}
-  .hero-art{display:flex;justify-content:center}
-  @media(max-width:720px){.hero .wrap{grid-template-columns:1fr}.hero-art{display:none}}
-</style>
 <section class="hero"><div class="wrap">
   <div>
     <p class="ask">「人が採れない」「書類やメールに追われて、本業に手が回らない」——<br>そんな悩み、ありませんか。</p>
@@ -89,101 +56,6 @@
   </div>
 </div></section>
 
-<!-- ===== 私たちについて ===== -->
-<style>
-  .sec{padding:60px 0;scroll-margin-top:72px}
-  .eyebrow{font-family:var(--en);font-size:12px;font-weight:700;letter-spacing:.2em;color:var(--orange);display:flex;align-items:center;gap:10px;margin-bottom:14px}
-  .eyebrow::before{content:"";width:22px;height:2px;background:var(--orange)}
-  .sec h2{font-family:var(--disp);font-size:clamp(22px,3.4vw,30px);font-weight:900;letter-spacing:.03em;line-height:1.4;margin-bottom:18px;text-wrap:balance}
-  .about p{font-size:15px;color:var(--ink2);line-height:1.95;max-width:40em}
-  .about .two{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:28px}
-  .about .pill{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:20px 22px}
-  .about .pill h3{font-size:16px;font-weight:700;margin-bottom:6px}
-  .about .pill p{font-size:13.5px;color:var(--sub);line-height:1.8}
-  .about .pill-link{display:block;text-decoration:none;color:inherit;transition:border-color .2s,transform .2s}
-  .about .pill-link:hover{border-color:var(--orange);transform:translateY(-2px)}
-  .about .pill-no{display:block;font-family:var(--en);font-size:11px;font-weight:700;letter-spacing:.16em;color:var(--orange);margin-bottom:4px}
-  .about .pill-go{display:inline-block;margin-top:8px;font-size:13px;font-weight:700;color:var(--orange)}
-  .philo{margin-top:40px;background:var(--bg2);color:var(--ink);border:1px solid var(--line);border-radius:18px;padding:40px 38px;display:grid;grid-template-columns:1fr 1.1fr;gap:40px;scroll-margin-top:72px}
-  .philo .eyebrow{margin-bottom:10px}
-  .philo-title{font-size:20px;font-weight:900;margin-bottom:6px}
-  .philo-story .philo-catch{font-size:17px;font-weight:900;color:var(--orange);margin-bottom:16px;line-height:1.6}
-  .philo-story p{font-size:14px;color:var(--ink2);line-height:1.95;max-width:none;margin-bottom:14px}
-  .philo-story .philo-end{color:var(--ink);font-weight:700;font-size:15px;margin-bottom:0}
-  .philo-list{display:flex;flex-direction:column;gap:18px;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:24px 24px}
-  .philo-list > div{display:flex;flex-direction:column;gap:6px;padding-bottom:18px;border-bottom:1px solid var(--line)}
-  .philo-list > div:last-child{border-bottom:none;padding-bottom:0}
-  .philo-list dt{font-family:var(--en);font-size:12px;font-weight:700;letter-spacing:.16em;color:var(--orange)}
-  .philo-list dt small{font-family:var(--body);letter-spacing:.04em;color:var(--sub);font-weight:500;margin-left:10px;font-size:11.5px}
-  .philo-list dd{font-size:14.5px;line-height:1.8;color:var(--ink)}
-  .philo-list dd.big{font-size:21px;font-weight:900;letter-spacing:.03em}
-  .philo-list .vis{display:block;font-size:16px;margin-bottom:6px}
-  .philo-list .exp{display:block;font-size:13.5px;color:var(--ink2)}
-  .values{list-style:none;display:flex;flex-direction:column;gap:12px;margin-top:2px}
-  .values b{font-size:15.5px}
-  .values span{font-family:var(--en);color:var(--orange);margin-right:8px;font-size:12px}
-  .values p{font-size:13px;color:var(--ink2);line-height:1.8;margin-top:2px}
-  @media(max-width:720px){.about .two{grid-template-columns:1fr}.philo{grid-template-columns:1fr;padding:26px 18px;gap:24px}.philo-list{padding:20px 18px}}
-</style>
-<section class="sec about" id="about"><div class="wrap">
-  <div class="eyebrow">ABOUT</div>
-  <h2>「人」と「仕事のやり方」から、<br>会社の可能性を動かす会社です。</h2>
-  <p>中小企業の多くは、「人が採れない」「今いる人が日々の業務に追われている」という二つの悩みを抱えています。私たちレバレッジは、<strong>採用支援</strong>で人を増やし、<strong>AI業務効率化</strong>で仕事を減らす。この両方から、その課題を根っこから動かします。難しい言葉は使いません。福岡・北九州から、近くで、一緒に手を動かしながらお手伝いします。</p>
-  <div class="two">
-    <a class="pill pill-link" href="recruit.html"><span class="pill-no">SERVICE 01</span><h3>採用支援</h3><p>採用代行（RPO）と求人媒体の販売。求人づくりから面接まで、採用の実務をまるごとお引き受けします。</p><span class="pill-go">くわしく →</span></a>
-    <a class="pill pill-link" href="ai.html"><span class="pill-no">SERVICE 02</span><h3>AI業務効率化</h3><p>メール・手順書・日報・提案書・議事録。毎日の書類仕事を、AIで早く終わる仕組みに変えます。</p><span class="pill-go">くわしく →</span></a>
-  </div>
-
-  <div class="philo" id="philosophy">
-    <div class="philo-story">
-      <div class="eyebrow">PHILOSOPHY</div>
-      <h3 class="philo-title">社名に込めた想い</h3>
-      <p class="philo-catch">レバレッジ ―― 小さな力で、世界を動かせ。</p>
-      <p>「レバレッジ(leverage)」とは、てこの原理。<br>"支点さえあれば、小さな力でも、巨大なものを動かせる"という原理です。</p>
-      <p>――規模が小さいから。人が足りないから。リソースがないから。<br>そんな理由で、挑戦をあきらめる会社を、一社でも減らしたい。</p>
-      <p>限られた力しかなくても、使い方次第で、成果は何倍にもなる。<br>私たちは、その"支点"になります。</p>
-      <p>採用で、人の可能性を解き放つ。<br>AIで、企業の力を何倍にも増幅させる。<br>お客様の挑戦に、最大の推進力を。</p>
-      <p class="philo-end">小さな力が、大きな成果を生む。<br>その瞬間を、私たちは本気で信じている。</p>
-    </div>
-    <dl class="philo-list">
-      <div><dt>MISSION<small>ミッション</small></dt><dd class="big">小さな力を、最大の成果に変える。</dd></div>
-      <div><dt>VISION<small>ビジョン</small></dt><dd><b class="vis">規模や環境を言い訳にせず、すべての企業が全力で挑戦できる世界へ。</b><span class="exp">リソースの差が、挑戦の差にならないように。<br>私たちは、企業の可能性を爆発させる"てこ"であり続けます。</span></dd></div>
-      <div><dt>VALUE<small>大切にする3つの価値観</small></dt><dd>
-        <ol class="values">
-          <li><b><span>01</span>本気で動かす</b><p>評論家にはならない。お客様の課題に飛び込み、結果が動くまで食らいつく。</p></li>
-          <li><b><span>02</span>期待を超える</b><p>言われたことをやるだけでは、価値にならない。お客様が想像していた一歩先まで届けて、「頼んでよかった」を生み出す。</p></li>
-          <li><b><span>03</span>挑戦を止めない</b><p>現状維持は後退。お客様と共に、自分たち自身も、常に次の高みへ挑み続ける。</p></li>
-        </ol>
-      </dd></div>
-    </dl>
-  </div>
-</div></section>
-
-<style>
-  .band{background:var(--bg);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-  .svc-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:26px}
-  .svc-card{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:20px 22px;box-shadow:0 1px 3px rgba(28,25,23,.04)}
-  .svc-card h3{font-size:15px;font-weight:700;margin-bottom:6px;display:flex;align-items:center;gap:8px}
-  .svc-card h3::before{content:"";width:7px;height:7px;border-radius:2px;background:var(--orange);flex-shrink:0}
-  .svc-card p{font-size:13.5px;color:var(--sub);line-height:1.8}
-  .svc-lead{font-size:15px;color:var(--ink2);max-width:40em;line-height:1.95}
-  @media(max-width:720px){.svc-grid{grid-template-columns:1fr}}
-</style>
-<!-- ===== 業務内容（くわしくは各ページ） ===== -->
-<style>
-  .svc2{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:26px}
-  .svc-big{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:18px;padding:28px 28px 24px;background:var(--bg);text-decoration:none;color:inherit;transition:border-color .2s,transform .2s,box-shadow .2s}
-  .svc-big:hover{border-color:var(--orange);transform:translateY(-3px);box-shadow:0 10px 26px rgba(28,25,23,.08)}
-  .svc-big .no{font-family:var(--en);font-size:11.5px;font-weight:700;letter-spacing:.16em;color:var(--orange)}
-  .svc-big h3{font-size:24px;font-weight:900;margin:4px 0 10px}
-  .svc-big > p{font-size:14px;color:var(--ink2);line-height:1.9}
-  .svc-big ul{list-style:none;margin:16px 0 18px;display:flex;flex-wrap:wrap;gap:6px}
-  .svc-big li{font-size:12.5px;background:var(--bg2);border:1px solid var(--line);border-radius:999px;padding:4px 12px;color:var(--ink2)}
-  .svc-big .pr{margin-top:auto;padding-top:16px;border-top:1px dashed var(--line);font-size:13px;color:var(--sub)}
-  .svc-big .pr b{font-size:22px;font-weight:900;color:var(--ink);margin:0 4px}
-  .svc-big .go{display:inline-block;margin-top:14px;font-weight:700;color:var(--orange);font-size:14.5px}
-  @media(max-width:760px){.svc2{grid-template-columns:1fr}.svc-big{padding:24px 22px 20px}.svc-big h3{font-size:21px}}
-</style>
 <section class="sec band" id="services"><div class="wrap">
   <div class="eyebrow">SERVICE</div>
   <h2>業務内容</h2>
@@ -208,115 +80,15 @@
   </div>
 </div></section>
 
-<!-- ===== 進め方 ===== -->
-<style>
-  .steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin-top:24px;counter-reset:st}
-  .step{position:relative;padding:0 14px}
-  .step:not(:last-child){border-right:1px solid var(--line)}
-  .step .n{font-family:var(--en);font-size:13px;font-weight:700;color:var(--orange)}
-  .step h4{font-size:14px;font-weight:700;margin:4px 0 5px}
-  .step p{font-size:12px;color:var(--sub);line-height:1.7}
-  .promise{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:30px}
-  .promise div{border:1px solid var(--line);border-left:3px solid var(--orange);border-radius:10px;padding:16px 20px}
-  .promise h4{font-size:14.5px;font-weight:700;color:var(--orange);margin-bottom:5px}
-  .promise p{font-size:13px;color:var(--ink2);line-height:1.8}
-  @media(max-width:720px){.steps{grid-template-columns:1fr;gap:14px}.step{border-right:none!important;border-left:2px solid var(--line)}.promise{grid-template-columns:1fr}}
-</style>
-<section class="sec"><div class="wrap">
-  <div class="eyebrow">HOW IT WORKS</div>
-  <h2>進め方</h2>
-  <div class="steps">
-    <div class="step"><div class="n">01</div><h4>無料相談</h4><p>30分〜1時間・無料。今の採用やお仕事の様子、お困りごとを伺います。</p></div>
-    <div class="step"><div class="n">02</div><h4>ご提案</h4><p>何をどこまでお任せいただくか、範囲とお見積りをご提案します。</p></div>
-    <div class="step"><div class="n">03</div><h4>ご契約</h4><p>契約条件・開始日をご確認いただきます。</p></div>
-    <div class="step"><div class="n">04</div><h4>実行</h4><p>採用の実務を代行／御社の書式に合わせてAIの仕組みを作ります。</p></div>
-    <div class="step"><div class="n">05</div><h4>報告・改善</h4><p>応募数や減った時間を一緒に確かめ、見ながら直していきます。</p></div>
-  </div>
-  <div class="promise">
-    <div><h4>決めた金額を超えません</h4><p>お見積りで決めた金額を超えて請求することはありません。採用代行は月額固定・成果報酬なしです。</p></div>
-    <div><h4>専属担当が一貫対応</h4><p>設計から運用まで、同じ担当者が責任を持って伴走。窓口は一人です。</p></div>
-    <div><h4>減らなければ、直します（AI業務効率化）</h4><p>手順どおり使って時間が減らなければ、1か月無料で直します。</p></div>
-    <div><h4>近くで付き添います</h4><p>福岡県内・近隣県なら、御社に伺ってお手伝いします。</p></div>
-  </div>
-</div></section>
-
-<!-- ===== 私たちのチーム ===== -->
-<style>
-  .team{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:24px}
-  .member{display:grid;grid-template-columns:120px 1fr;gap:20px;align-items:start;border:1px solid var(--line);border-radius:16px;padding:22px;background:var(--bg)}
-  .photo{width:120px;height:120px;border-radius:50%;background:var(--orange-soft);display:flex;align-items:center;justify-content:center;font-size:40px;font-weight:900;color:var(--orange);overflow:hidden}
-  .photo img{width:100%;height:100%;object-fit:cover}
-  .member .role{font-size:12px;font-weight:700;color:var(--orange);letter-spacing:.04em}
-  .member .nm{font-size:20px;font-weight:900;letter-spacing:.08em;margin:2px 0 2px}
-  .member .en{font-family:var(--en);font-size:11px;letter-spacing:.16em;color:var(--sub);margin-bottom:10px}
-  .member p{font-size:13.5px;color:var(--ink2);line-height:1.85}
-  .member .ml{display:inline-block;margin-top:10px;font-size:13px;font-weight:700;color:var(--ink);text-decoration:none}
-  @media(max-width:760px){.team{grid-template-columns:1fr}}
-  @media(max-width:460px){.member{grid-template-columns:1fr;justify-items:start}.photo{width:96px;height:96px;font-size:32px}}
-</style>
-<section class="sec" id="team"><div class="wrap">
-  <div class="eyebrow">TEAM</div>
-  <h2>私たちがお手伝いします</h2>
-  <p class="svc-lead">窓口は2人。どちらにご相談いただいても、2人で一緒に考えます。</p>
-  <!--
-    ▼ 写真の入れ方
-    写真ファイル（例：kuboyama.jpg）をこのファイルと同じ場所に置き、
-    <div class="photo">久</div> を <div class="photo"><img src="kuboyama.jpg" alt="久保山 蓮"></div> に書き換える。
-  -->
-  <div class="team">
-    <div class="member">
-      <div class="photo">久</div>
-      <div>
-        <div class="role">代表取締役／採用支援</div>
-        <div class="nm">久保山 蓮</div>
-        <div class="en">REN KUBOYAMA</div>
-        <p>採用支援を担当。求人づくりから面接まで、採用の実務に寄り添い「人が採れない」をいっしょに動かします。</p>
-        <a class="ml" href="mailto:r.kuboyama@leverage-jp.com">r.kuboyama@leverage-jp.com</a>
-      </div>
-    </div>
-    <div class="member">
-      <div class="photo">中</div>
-      <div>
-        <div class="role">AI技術担当／AI業務効率化</div>
-        <div class="nm">中村 洸貴</div>
-        <div class="en">KOUKI NAKAMURA</div>
-        <p>AI業務効率化を担当。御社のやり方に合わせてAIの仕組みを作り、社内で使われ続けるまで近くで伴走します。</p>
-        <a class="ml" href="mailto:k.nakamura@leverage-jp.com">k.nakamura@leverage-jp.com</a>
-      </div>
-    </div>
-  </div>
-</div></section>
-
-<!-- ===== よくある質問 ===== -->
-<style>
-  .faq{margin-top:22px;border-top:1px solid var(--line)}
-  .faq details{border-bottom:1px solid var(--line)}
-  .faq summary{list-style:none;cursor:pointer;padding:18px 40px 18px 4px;font-size:15px;font-weight:700;position:relative;display:flex;gap:12px}
-  .faq summary::-webkit-details-marker{display:none}
-  .faq summary::before{content:"Q";font-family:var(--en);color:var(--orange);font-weight:700}
-  .faq summary::after{content:"+";position:absolute;right:8px;top:14px;font-size:22px;color:var(--orange);font-weight:400}
-  .faq details[open] summary::after{content:"−"}
-  .faq .a{padding:0 4px 18px 28px;font-size:14px;color:var(--ink2);line-height:1.9}
-</style>
-<section class="sec band" id="faq"><div class="wrap">
-  <div class="eyebrow">FAQ</div>
-  <h2>よくある質問</h2>
-  <div class="faq">
-    <details><summary>相談だけでも大丈夫ですか？</summary><div class="a">はい、大丈夫です。30分〜1時間の無料相談では、お困りごとを伺って「できること・費用」をお伝えするだけです。無理な売り込みはいたしません。</div></details>
-    <details><summary>AIにくわしい社員がいなくても使えますか？</summary><div class="a">はい。社員の方が迷わず使えるよう、使い方の説明の時間を取ります。作ったあとの質問は、月額サポートで何度でも受け付けます。</div></details>
-    <details><summary>会社の情報をAIに入れても大丈夫ですか？</summary><div class="a">AIの法人向けプランをご契約いただくと、入力した内容はAIの学習に使われません。そのうえで、パスワードや個人番号、お客様からお預かりした秘密の情報など「入れない情報」を、最初に御社と一緒に決めて社員の方にもお伝えします。</div></details>
-    <details><summary>費用はどれくらいかかりますか？</summary><div class="a">採用代行は月15万円から（税別）、AI業務効率化は5つの仕事から2つを選んで30万円（税別）です。くわしくは<a href="recruit.html#price" style="color:var(--orange)">採用支援の料金</a>・<a href="ai.html#price-ai" style="color:var(--orange)">AI業務効率化の料金</a>をご覧ください。お見積りで決めた金額を超えて請求することはありません。</div></details>
-    <details><summary>北九州以外の会社でも頼めますか？</summary><div class="a">福岡県内と近隣の県であれば、伺ってお手伝いします。それ以外の地域の方も、まずはお気軽にご相談ください。</div></details>
-  </div>
+<!-- ===== 私たちについて（短く。くわしくは about.html） ===== -->
+<section class="sec about" id="about"><div class="wrap">
+  <div class="eyebrow">ABOUT</div>
+  <h2>「人」と「仕事のやり方」から、<br>会社の可能性を動かす会社です。</h2>
+  <p>私たちレバレッジは、<strong>採用支援</strong>で人を増やし、<strong>AI業務効率化</strong>で仕事を減らす。この両方から、中小企業の課題を根っこから動かします。福岡・北九州から、近くで、一緒に手を動かしながらお手伝いします。</p>
+  <a class="more" href="about.html">私たちについて・社名に込めた想い →</a>
 </div></section>
 
 <!-- ===== お知らせ ===== -->
-<style>
-  .news-list{list-style:none;margin-top:20px;border-top:1px solid var(--line)}
-  .news-list li{display:grid;grid-template-columns:120px 1fr;gap:16px;padding:16px 4px;border-bottom:1px solid var(--line);font-size:14.5px;line-height:1.8}
-  .news-list time{font-family:var(--en);font-weight:600;color:var(--sub);font-size:13.5px;letter-spacing:.04em}
-  @media(max-width:560px){.news-list li{grid-template-columns:1fr;gap:2px}}
-</style>
 <section class="sec" id="news"><div class="wrap">
   <div class="eyebrow">NEWS</div>
   <h2>お知らせ</h2>
@@ -330,76 +102,29 @@
   </ul>
 </div></section>
 
-<!-- ===== 会社概要 ===== -->
-<style>
-  .company-tbl{width:100%;border-collapse:collapse;margin-top:20px;font-size:14.5px}
-  .company-tbl th,.company-tbl td{text-align:left;padding:15px 8px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.8}
-  .company-tbl th{width:140px;font-weight:700;color:var(--ink2);white-space:nowrap}
-  .company-tbl tr:first-child th,.company-tbl tr:first-child td{border-top:1px solid var(--line)}
-  .tbd{display:inline-block;font-size:11px;font-weight:700;color:var(--orange);background:var(--orange-soft);border-radius:5px;padding:1px 7px;margin-left:6px;vertical-align:2px}
-  @media(max-width:560px){.company-tbl th,.company-tbl td{display:block;width:auto;padding:4px 4px}.company-tbl th{padding-top:14px;border-bottom:none!important}.company-tbl td{padding-bottom:14px}}
-</style>
-<section class="sec band" id="company"><div class="wrap">
-  <div class="eyebrow">COMPANY</div>
-  <h2>会社概要</h2>
-  <!-- ▼【公開前】「確認中」の印（class="tbd"）は、中身を書き換えたら消してください -->
-  <table class="company-tbl">
-    <tr><th>会社名</th><td>株式会社レバレッジ（LEVERAGE Inc.）</td></tr>
-    <tr><th>設立</th><td>2027年○月○日<span class="tbd">確認中</span></td></tr>
-    <tr><th>代表者</th><td>代表取締役 久保山 蓮</td></tr>
-    <tr><th>所在地</th><td>〒803-0827 福岡県北九州市小倉北区緑ケ丘1-8-12</td></tr>
-    <tr><th>事業内容</th><td>採用支援（採用代行〈RPO〉／求人原稿の作成・改善／スカウト運用／求人媒体の販売・選定・掲載サポート）<br>AI業務効率化（仕組みづくり／導入・定着までの伴走サポート／業務自動化ツールの開発）</td></tr>
-    <tr><th>対応エリア</th><td>福岡県内・近隣県（その他の地域はご相談ください）</td></tr>
-    <tr><th>お問い合わせ</th><td>採用支援：久保山 蓮（r.kuboyama@leverage-jp.com）<br>AI業務効率化：中村 洸貴（k.nakamura@leverage-jp.com）</td></tr>
-  </table>
-</div></section>
-
-<!-- ===== お問い合わせ ===== -->
-<style>
-  .contact{background:var(--orange-soft);border-top:1px solid var(--line)}
-  .contact .eyebrow{color:var(--orange)}
-  .contact h2{color:var(--ink);font-family:var(--disp);font-size:clamp(22px,3.4vw,30px);font-weight:900;letter-spacing:.03em;margin-bottom:12px}
-  .invite{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:40px 36px;margin-top:26px;text-align:center}
-  .invite .lead{font-size:16px;color:var(--ink);font-weight:700;line-height:1.9;margin-bottom:12px}
-  .invite .sub{font-size:14px;color:var(--ink2);line-height:1.95;max-width:36em;margin:0 auto 24px}
-  .invite .cta{display:inline-block;background:var(--orange);color:#fff;padding:13px 30px;border-radius:999px;font-weight:700;font-size:14.5px;text-decoration:none}
-  .invite .reach{margin-top:26px;padding-top:24px;border-top:1px solid var(--line);display:flex;justify-content:center;gap:12px 36px;flex-wrap:wrap}
-  .invite .reach .row{font-size:14.5px;color:var(--ink);font-weight:700}
-  .invite .reach .person{text-align:left}
-  .invite .reach .who{font-size:12.5px;font-weight:700;color:var(--orange);margin-bottom:4px}
-  .invite .reach a{text-decoration:none}
-  .invite .reach .k{font-family:var(--en);font-size:11px;font-weight:600;color:var(--sub);letter-spacing:.1em;margin-right:8px}
-  @media(max-width:720px){.invite{padding:32px 22px}.invite .reach{flex-direction:column;gap:18px;align-items:center}.invite .reach .row{font-size:13.5px}}
-</style>
-<section class="sec contact" id="contact"><div class="wrap">
-  <div class="eyebrow">CONTACT</div>
-  <h2>採用や日々の業務で、お困りの企業様へ</h2>
-  <div class="invite">
-    <p class="lead">まずは30分〜1時間、無料でお話を聞かせてください。</p>
-    <p class="sub">「人が採れない」「書類仕事に追われている」「AIを何から始めればいいか分からない」――どんなお悩みでも、まずは一度ご相談ください。下のボタンからメールでお気軽にご連絡ください。御社の状況を伺い、できること・費用をお伝えします。無理な売り込みはいたしません。</p>
-    <a href="#contact" class="cta" data-form>無料相談を申し込む（メール）</a>
-    <div class="reach">
-      <div class="person"><div class="who">採用支援　久保山 蓮</div><div class="row"><span class="k">MAIL</span><a href="mailto:r.kuboyama@leverage-jp.com">r.kuboyama@leverage-jp.com</a></div></div>
-      <div class="person"><div class="who">AI業務効率化　中村 洸貴</div><div class="row"><span class="k">MAIL</span><a href="mailto:k.nakamura@leverage-jp.com">k.nakamura@leverage-jp.com</a></div></div>
-    </div>
+<!-- ===== 無料相談の帯 ===== -->
+<section class="cta-band"><div class="wrap">
+  <h2>まずは30分〜1時間、無料でご相談ください。</h2>
+  <p>「人が採れない」「書類仕事に追われている」――どんなお悩みでも大丈夫です。</p>
+  <div class="btns">
+    <a href="contact.html" class="btn btn-primary" data-form>無料相談を申し込む（メール）</a>
+    <a href="contact.html#flow" class="btn btn-ghost" style="background:#fff">ご相談の流れを見る</a>
   </div>
 </div></section>
 
-<!-- ===== フッター ===== -->
-<style>
-  .ft{padding:28px 0;border-top:1px solid var(--line);background:var(--bg)}
-  .ft .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
-  .ft .b{display:flex;align-items:center;gap:9px;font-weight:700;font-size:15px}
-  .ft .cp{font-family:var(--en);font-size:11px;color:var(--sub);letter-spacing:.08em}
-</style>
+<!-- ===== フッター（全ページ共通） ===== -->
 <footer class="ft"><div class="wrap">
-  <div class="b">
+  <a class="b" href="index.html" style="text-decoration:none">
     <svg width="22" height="20" viewBox="1 2 38 35" aria-hidden="true"><line x1="3" y1="30" x2="37" y2="14" stroke="var(--ink)" stroke-width="4" stroke-linecap="round"/><polygon points="22,21 15,35 29,35" fill="var(--orange)"/><rect x="29" y="4" width="8" height="8" fill="var(--orange)"/></svg>
     株式会社レバレッジ
-  </div>
+  </a>
+  <nav class="ft-nav" aria-label="フッターメニュー">
+    <a href="recruit.html">採用支援</a><a href="ai.html">AI業務効率化</a><a href="about.html">私たちについて</a><a href="team.html">メンバー</a><a href="faq.html">よくある質問</a><a href="company.html">会社概要</a><a href="contact.html">お問い合わせ</a>
+  </nav>
   <div class="cp">© <span data-year>2027</span> LEVERAGE Inc.</div>
 </div></footer>
 
-<script src="site.js?v=6"></script>
+<script src="budoux.js?v=1"></script>
+<script src="site.js?v=7"></script>
 </body>
 </html>
