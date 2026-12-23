@@ -25,13 +25,17 @@
   .wrap{max-width:960px;margin:0 auto;padding:0 20px}
   a{color:inherit}
   @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-  .rvid{max-width:760px;margin:22px 0 28px}
+  .rvids{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin:22px 0 30px}
+  @media(max-width:720px){.rvids{grid-template-columns:1fr;gap:26px}}
+  .rvid .vt{font-size:15.5px;font-weight:700;color:var(--ink);margin-bottom:10px;line-height:1.5}
+  .rvid .vt span{display:block;font-size:12.5px;color:var(--orange);letter-spacing:.08em;margin-bottom:2px}
   .rvid .vid{position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:var(--bg2);border:1px solid var(--line);box-shadow:0 6px 24px rgba(28,25,23,.08)}
   .rvid .vid:empty{display:none}
   .rvid .vid iframe,.rvid .vid video,.rvid .vid img{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover}
   .rvid .vid button.play{position:absolute;inset:0;border:0;background:none;cursor:pointer}
   .rvid .vid button.play::after{content:"▶";position:absolute;right:14px;bottom:14px;width:52px;height:52px;border-radius:50%;background:var(--orange);color:#fff;font-size:18px;display:flex;align-items:center;justify-content:center;padding-left:3px;box-shadow:0 4px 14px rgba(0,0,0,.25)}
-  @media(max-width:600px){.rvid .vid button.play::after{top:10px;right:10px;bottom:auto;width:42px;height:42px;font-size:15px}}
+  .rvid .vid:not(.pbr) button.play::after{top:14px;bottom:auto}
+  @media(max-width:600px){.rvid .vid button.play::after{width:44px;height:44px;font-size:15px;right:10px}.rvid .vid:not(.pbr) button.play::after{top:10px}.rvid .vid.pbr button.play::after{bottom:10px}}
   .rvid .cap{font-size:13px;color:var(--sub);margin-top:8px}
 </style>
 <link rel="stylesheet" href="common.css?v=6">
@@ -132,10 +136,18 @@
   <div class="eyebrow">SERVICE</div>
   <h2>採用支援でできること</h2>
   <p class="svc-lead">採用の一部だけでも、全部まるごとでも。御社の状況に合わせて、必要なところをお引き受けします。</p>
-  <!-- 紹介動画：差し替えるときは videos/rpo.mp4 と videos/rpo-poster.jpg を入れ替える -->
-  <div class="rvid">
-    <div class="vid" data-youtube="" data-mp4="videos/rpo.mp4" data-poster="videos/rpo-poster.jpg" data-title="採用の実務を、まるごと引き受けます"></div>
-    <p class="cap">1分でわかる、採用代行（動画・音声あり）</p>
+  <!-- 紹介動画：差し替えるときは videos/ の rpo.mp4（採用代行）・media.mp4（求人媒体）と、それぞれの -poster.jpg を入れ替える -->
+  <div class="rvids">
+    <div class="rvid">
+      <p class="vt"><span>01 採用代行</span>採用の実務を、まるごと引き受けます</p>
+      <div class="vid" data-youtube="" data-mp4="videos/rpo.mp4" data-poster="videos/rpo-poster.jpg" data-title="採用代行"></div>
+      <p class="cap">約1分・音声あり</p>
+    </div>
+    <div class="rvid">
+      <p class="vt"><span>03 求人媒体の販売</span>求人媒体の販売、お任せください</p>
+      <div class="vid pbr" data-youtube="" data-mp4="videos/media.mp4" data-poster="videos/media-poster.jpg" data-title="求人媒体の販売"></div>
+      <p class="cap">約50秒・音声あり</p>
+    </div>
   </div>
   <div class="svc-list">
     <div class="svc-item"><div class="no">01</div><div><h3>採用代行（RPO）</h3><p>「誰を・どう採るか」の設計から、日々の実務まで。採用計画づくり、進捗管理、応募者とのやり取りまで、御社の採用チームの一員として動きます。どこまで任せるかは自由に選べます。</p></div></div>
