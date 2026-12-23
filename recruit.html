@@ -271,6 +271,13 @@
   .submit{background:var(--orange);color:#fff;border:none;border-radius:999px;padding:14px;font-size:15px;font-weight:700;font-family:var(--body);cursor:pointer;margin-top:4px}
   .submit:hover{filter:brightness(1.05)}
   .form-note{font-size:12.5px;color:var(--sub);text-align:center;margin-top:-4px}
+  .contact .wrap{text-align:center}.contact .eyebrow{justify-content:center}.contact .lead{margin-left:auto;margin-right:auto}
+  .cbox{max-width:640px;margin:30px auto 0;background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:32px 28px 26px;text-align:center;display:flex;flex-direction:column;gap:14px;box-shadow:0 1px 3px rgba(28,25,23,.04)}
+  .cbox-t{font-size:17px;font-weight:700}
+  .cbox-d{font-size:14.5px;color:var(--ink2);line-height:1.9}
+  .cbox .submit{text-decoration:none;display:block;max-width:420px;width:100%;margin:4px auto 0}
+  .cbox-who{border-top:1px solid var(--line);padding-top:16px;margin-top:4px;font-size:15px;font-weight:700;color:var(--ink);letter-spacing:.04em}
+  .cbox-who span{display:block;font-size:12.5px;font-weight:700;color:var(--orange);letter-spacing:.08em;margin-bottom:4px}
   .persons-col{display:flex;flex-direction:column;gap:14px}
   .persons-col .or{font-size:14px;color:var(--sub);line-height:1.7}
   .dev-note{font-size:13px;color:var(--orange);background:rgba(242,107,29,.1);border:1px solid rgba(242,107,29,.3);border-radius:10px;padding:12px 16px;margin-top:22px;line-height:1.7}
@@ -282,23 +289,12 @@
   <h2>まずは30分〜1時間、無料でお話を聞かせてください。</h2>
   <p class="lead">「何から手をつければいいか分からない」という段階でも大丈夫です。お申し込みフォームから、お気軽にご連絡ください。</p>
 
-  <div class="contact-grid">
-    <!-- フォームで相談 -->
-    <div class="cform" style="justify-content:center;text-align:center;gap:14px">
-      <p style="font-size:16px;font-weight:700">無料相談のお申し込み</p>
-      <p style="font-size:14.5px;color:var(--ink2);line-height:1.9">下のボタンを押すと、お申し込みフォームが開きます。会社名・お名前・ご相談内容をご記入のうえ、送ってください。</p>
-      <a class="submit" data-form href="#contact" style="text-decoration:none;display:block">無料相談を申し込む（フォーム）</a>
-      <p class="form-note">※ 2営業日以内に担当よりご連絡します。</p>
-    </div>
-
-    <!-- 担当者 -->
-    <div class="persons-col">
-      <p class="or">このサービスの担当</p>
-      <div class="person">
-        <div class="role">代表取締役</div>
-        <div class="nm">久保山 蓮</div>
-      </div>
-    </div>
+  <div class="cbox">
+    <p class="cbox-t">無料相談のお申し込み</p>
+    <p class="cbox-d">下のボタンを押すと、お申し込みフォームが開きます。会社名・お名前・ご相談内容をご記入のうえ、送ってください。</p>
+    <a class="submit" data-form href="#contact">無料相談を申し込む（フォーム）</a>
+    <p class="form-note">※ 2営業日以内に担当よりご連絡します。</p>
+    <p class="cbox-who"><span>このサービスの担当</span>採用支援　久保山 蓮</p>
   </div>
 
 </div></section>
