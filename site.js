@@ -3,9 +3,10 @@
    ここだけ書き換えればOKです。
    ===================================================== */
 
-// 「メールで無料相談する」ボタンの宛先（2人に同時に届きます）
-// 宛先を変えたいときは、ここだけ書き換えてください。
-const CONTACT_MAILS = 'r.kuboyama@leverage-jp.com,k.nakamura@leverage-jp.com';
+// 「無料相談を申し込む」ボタンの行き先（グーグルフォーム）
+// 届いた問い合わせは、フォームの「回答」で2人とも見られます。
+// フォームを作り直したときは、ここのURLだけ書き換えてください。
+const CONTACT_FORM = 'https://docs.google.com/forms/d/e/1FAIpQLSfj-XarbcZftr5DAu3Sb7_vjUaz28kaIdMKYQW3I76OaHhSPw/viewform';
 
 /* ---- ここから下はさわらなくてOK ---- */
 document.addEventListener('DOMContentLoaded', () => {
@@ -14,12 +15,11 @@ document.addEventListener('DOMContentLoaded', () => {
     document.querySelectorAll('section, .ft').forEach(el => { try { window.lvBudoux(el); } catch (e) {} });
   }
 
-  // 「メールで無料相談する」ボタンの行き先
-  const mail = 'mailto:' + CONTACT_MAILS +
-    '?subject=' + encodeURIComponent('【HPより】無料相談のお申し込み') +
-    '&body=' + encodeURIComponent('会社名：\nお名前：\nご相談内容（採用／AI業務効率化／その他）：\n');
+  // 「無料相談を申し込む」ボタンは、フォームを新しいタブで開く
   document.querySelectorAll('[data-form]').forEach(a => {
-    a.href = mail;
+    a.href = CONTACT_FORM;
+    a.target = '_blank';
+    a.rel = 'noopener';
   });
 
   // メニュー（スマホは開閉式、「業務内容」は押すと開く）
