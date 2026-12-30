@@ -8,7 +8,21 @@
 // フォームを作り直したときは、ここのURLだけ書き換えてください。
 const CONTACT_FORM = 'https://docs.google.com/forms/d/e/1FAIpQLSfj-XarbcZftr5DAu3Sb7_vjUaz28kaIdMKYQW3I76OaHhSPw/viewform';
 
+// Googleアナリティクスの測定ID（使うのをやめるときは '' にする）
+const GA_ID = 'G-DYK8P95LRD';
+
 /* ---- ここから下はさわらなくてOK ---- */
+// アクセス解析：本番のサイトだけで数える（確認用のURLやプレビューでは動かない）
+window.dataLayer = window.dataLayer || [];
+function gtag() { window.dataLayer.push(arguments); }
+const gaOn = GA_ID && location.hostname === 'fxxkinguse2223-rgb.github.io';
+if (gaOn) {
+  const g = document.createElement('script');
+  g.async = true; g.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+  document.head.appendChild(g);
+  gtag('js', new Date());
+  gtag('config', GA_ID, { allow_google_signals: false, allow_ad_personalization_signals: false });
+}
 document.addEventListener('DOMContentLoaded', () => {
   // スマホで日本語が変な所で改行されないように（言葉の切れ目でだけ改行する）
   if (window.lvBudoux) {
@@ -27,7 +41,10 @@ document.addEventListener('DOMContentLoaded', () => {
     if (!box) return;
     const wrap = box.closest('.agree');
     a.addEventListener('click', e => {
-      if (box.checked) return;
+      if (box.checked) {
+        if (gaOn) gtag('event', 'contact_form_open', { page_name: document.body.dataset.page });
+        return;
+      }
       e.preventDefault();
       err.textContent = '「個人情報の取り扱い」をご確認のうえ、チェックを入れてください。';
       box.setAttribute('aria-invalid', 'true');
