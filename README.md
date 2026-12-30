@@ -10,6 +10,7 @@
  contact.html … 無料相談・お問い合わせ（ご相談からの流れ）
  privacy.html … 個人情報の取り扱い
  ogp.png      … LINEやSNSでURLを送ったときに出る画像
+ googlea90454986e66ff01.html … Google検索の管理者確認用（消さないでください）
  common.css / site.css … 見た目の設定
  design.css   … 大きな文字・色のメリハリの設定（この行を各ページから消すと前の見た目に戻ります）
  site.js      … 共通の設定（相談ボタンのフォームのURLはここ）
