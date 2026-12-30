@@ -47,7 +47,7 @@
    動き：開いた瞬間の始まり画面（トップのみ・1回だけ）
    ===================================================== */
 .intro{position:fixed;inset:0;z-index:100;background:#fff;display:flex;align-items:center;justify-content:center;overflow:hidden;cursor:pointer}
-.intro.lift{transform:translateY(-100%);transition:transform .6s cubic-bezier(.7,0,.3,1)}
+.intro.lift{opacity:0;transition:opacity .6s ease}
 .intro svg{width:min(86vw,400px);height:auto;overflow:visible}
 .intro .beam{transform-box:view-box;transform-origin:22px 21px;transform:rotate(50deg);animation:lv-beam .3s cubic-bezier(.3,1.5,.5,1) .45s forwards}
 .intro .drop{opacity:0;animation:lv-drop .75s linear forwards}

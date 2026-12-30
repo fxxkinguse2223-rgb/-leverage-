@@ -8,14 +8,21 @@
 <meta property="og:title" content="無料相談・お問い合わせ｜株式会社レバレッジ">
 <meta property="og:description" content="福岡・北九州の中小企業に、採用支援とAI業務効率化を。近くで付き添いながらお手伝いします。">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://fxxkinguse2223-rgb.github.io/-leverage-/contact.html">
+<meta property="og:site_name" content="株式会社レバレッジ">
+<meta property="og:image" content="https://fxxkinguse2223-rgb.github.io/-leverage-/ogp.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://fxxkinguse2223-rgb.github.io/-leverage-/contact.html">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%221 2 38 35%22%3E%3Cline x1=%223%22 y1=%2230%22 x2=%2237%22 y2=%2214%22 stroke=%22%231C1917%22 stroke-width=%224%22 stroke-linecap=%22round%22/%3E%3Cpolygon points=%2222,21 15,35 29,35%22 fill=%22%23F26B1D%22/%3E%3Crect x=%2229%22 y=%224%22 width=%228%22 height=%228%22 fill=%22%23F26B1D%22/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="site.css?v=3">
-<link rel="stylesheet" href="common.css?v=6">
+<link rel="stylesheet" href="common.css?v=8">
+<script>/* ページの切り替わり：前のページから続けてオレンジの画面を出す */if(/^lvpt\|/.test(window.name)&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('pt-in','pt-on')</script>
+<link rel="stylesheet" href="design.css?v=5">
 </head>
-<body data-page="contact">
+<body id="lv" data-page="contact">
 
 <!-- ===== ヘッダー（全ページ共通） ===== -->
 <header class="hdr" id="hdr"><div class="wrap">
@@ -46,7 +53,12 @@
   <div class="invite">
     <p class="lead">まずは30分〜1時間、無料でお話を聞かせてください。</p>
     <p class="sub">「人が採れない」「書類仕事に追われている」「AIを何から始めればいいか分からない」――どんなお悩みでも、まずは一度ご相談ください。下のボタンから、お申し込みフォームでお気軽にご連絡ください。御社の状況を伺い、できること・費用をお伝えします。無理な売り込みはいたしません。</p>
-    <a href="#contact" class="cta" data-form>無料相談を申し込む（フォーム）</a>
+    <div class="agree">
+      <p class="agree-t">個人情報の取り扱いについて</p>
+      <div class="agree-row"><span class="req">必須</span><input type="checkbox" id="agree"><span class="agree-l"><a href="privacy.html" target="_blank" rel="noopener">個人情報の取り扱い<svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4.5 1h8.5v8.5M1 4.5h8.5V13H1z"/></svg><span class="vh">（新しいタブで開きます）</span></a><label for="agree">について同意します</label></span></div>
+      <p class="agree-e" id="agree-e" role="alert"></p>
+    </div>
+    <a href="#contact" class="cta" data-form data-agree>無料相談を申し込む（フォーム）</a>
     <div class="reach">
       <div class="person"><div class="who">採用支援</div><div class="row">久保山 蓮</div></div>
       <div class="person"><div class="who">AI業務効率化</div><div class="row">中村 洸貴</div></div>
@@ -66,7 +78,7 @@
     <div class="step"><div class="n">05</div><h4>報告・改善</h4><p>応募数や減った時間を一緒に確かめ、見ながら直していきます。</p></div>
   </div>
   <div class="promise">
-    <div><h4>決めた金額を超えません</h4><p>お見積りで決めた金額を超えて請求することはありません。採用代行は月額固定・成果報酬なしです。</p></div>
+    <div><h4>決めた金額を超えません</h4><p>お見積りで決めた金額を超えて請求することはありません。（AI業務効率化では、AIの利用料は別です）採用代行は月額固定・成果報酬なしです。</p></div>
     <div><h4>担当者が最後まで付き添います</h4><p>採用支援は久保山、AI業務効率化は中村が、設計から運用まで責任を持って担当します。</p></div>
     <div><h4>減らなければ、直します（AI業務効率化）</h4><p>手順どおり使って時間が減らなければ、<span class="nw">1か月</span>無料で直します。</p></div>
     <div><h4>全国どこでも対応します</h4><p>全国どこでも対応可能です。場所によってオンライン、もしくはご訪問でお手伝いします。</p></div>
@@ -80,12 +92,12 @@
     株式会社レバレッジ
   </a>
   <nav class="ft-nav" aria-label="フッターメニュー">
-    <a href="about.html">私たちについて</a><a href="recruit.html">採用支援</a><a href="ai.html">AI業務効率化</a><a href="faq.html">よくある質問</a><a href="company.html">会社概要</a><a href="contact.html">お問い合わせ</a>
+    <a href="about.html">私たちについて</a><a href="recruit.html">採用支援</a><a href="ai.html">AI業務効率化</a><a href="faq.html">よくある質問</a><a href="company.html">会社概要</a><a href="contact.html">お問い合わせ</a><a href="privacy.html">個人情報の取り扱い</a>
   </nav>
   <div class="cp">© <span data-year>2027</span> LEVERAGE Inc.</div>
 </div></footer>
 
 <script src="budoux.js?v=1"></script>
-<script src="site.js?v=10"></script>
+<script src="site.js?v=15"></script>
 </body>
 </html>
