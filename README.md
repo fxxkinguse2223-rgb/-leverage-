@@ -11,6 +11,7 @@
  privacy.html … 個人情報の取り扱い
  ogp.png      … LINEやSNSでURLを送ったときに出る画像
  googlea90454986e66ff01.html … Google検索の管理者確認用（消さないでください）
+ CNAME        … ホームページの住所（leverage-jp.com）の設定（消さないでください）
  sitemap.xml  … Googleにページの一覧を知らせるファイル
  common.css / site.css … 見た目の設定
  design.css   … 大きな文字・色のメリハリの設定（この行を各ページから消すと前の見た目に戻ります）

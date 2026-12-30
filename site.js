@@ -15,7 +15,7 @@ const GA_ID = 'G-DYK8P95LRD';
 // アクセス解析：本番のサイトだけで数える（確認用のURLやプレビューでは動かない）
 window.dataLayer = window.dataLayer || [];
 function gtag() { window.dataLayer.push(arguments); }
-const gaOn = GA_ID && location.hostname === 'fxxkinguse2223-rgb.github.io';
+const gaOn = GA_ID && ['leverage-jp.com', 'www.leverage-jp.com', 'fxxkinguse2223-rgb.github.io'].includes(location.hostname);
 if (gaOn) {
   const g = document.createElement('script');
   g.async = true; g.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
